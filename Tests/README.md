@@ -1,5 +1,8 @@
 # Tests
 
+[![Tests](https://github.com/Pokemon-Tectonic-Team/Pokemon-Essentials-Chasm-Engine/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/Pokemon-Tectonic-Team/Pokemon-Essentials-Chasm-Engine/actions/workflows/tests.yml?query=branch%3Amain)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fpokemon-tectonic-team.github.io%2FPokemon-Essentials-Chasm-Engine%2Fbadge.json)](https://pokemon-tectonic-team.github.io/Pokemon-Essentials-Chasm-Engine/)
+
 Unit tests, not part of game code. Maintained by senior programmers and run
 automatically through GitHub actions, so most team members don't have to worry
 about the specifics. If you're interested in learning though, writing your own
@@ -41,6 +44,9 @@ working before, that might point to an issue in your PR before anyone else has
 to look at it (though sometimes it's intentionally changed behaviour and the
 test needs updating).
 
+The coverage badge above links to the whole-codebase report for `main`, updated
+each time its tests pass.
+
 ## Layout
 
 Tests are organised as mirrors to plugins. For example, a test that covers the
@@ -66,15 +72,37 @@ class MoveDexEntrySceneTest < Minitest::Test
 end
 ```
 
+Keep each test to one behaviour and at most three assertions (lint checks this).
+The first failing assertion ends a test, so when you check several values of one
+result, compare them together, which shows every wrong value at once:
+
+```ruby
+assert_attributes({ hp: 1, index: 0, boss?: false }, TestBattler.new)
+assert_equal [:WATER], attackers.select { |type| super_effective?(type) }
+```
+
 ## Using game code
 
 If your tests rely on game code from another file, add it to the `PLUGIN_FILES`
 list in `Tests/support/plugin_files.rb`.
 
-If the code you're testing relies on Essentials internals, either add a simple
-fake version of that function to the appropriate stub file under
-`Tests/support/`, or to load the real version, add its name to the
-`CORE_SCRIPTS` list in `plugin_files.rb`.
+If it relies on Essentials code instead, add that script's name to the
+`CORE_SCRIPTS` list in the same file.
+
+To swap out a game method while a test runs, for example to record a message
+instead of showing it, use `stub`. The real method comes back once the block
+ends.
+
+```ruby
+Graphics.stub(:height, 401) { assert_equal 3, pbDefaultMessageLines }
+```
+
+For a method that isn't on an object, like `pbMessage`, write `stub` on its own:
+
+```ruby
+messages = []
+stub(:pbMessage, ->(text, *) { messages.push(text) }) { codeThatShowsMessages }
+```
 
 Tests don't read the game's PBS data. Each test registers the records it needs,
 types included, with the helpers in `Tests/support/record_factories.rb`:

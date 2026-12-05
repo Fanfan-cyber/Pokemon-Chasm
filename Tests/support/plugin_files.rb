@@ -6,6 +6,7 @@ module PluginFiles
         FileTests
         Intl_Messages
         PBDebug
+        Errors
         Validation
         Compiler
         PluginManager
@@ -38,6 +39,15 @@ module PluginFiles
         "Chasm Battle/BattleHandlers.rb",
         "Chasm Battle/AI/AI_Boss.rb",
         "Chasm Battle/Battler/Battler_Properties.rb",
+        "Chasm Battle/Battler/Battler_Stats.rb",
+        "Chasm Battle/Battler/Battler_StatStages.rb",
+        "Chasm Battle/LevelingAndStats/GlobalStatCalc.rb",
+        "Chasm Battle/Battle/PokeBattle_Misc.rb",
+        "Chasm Battle/Move/Move_Helpers.rb",
+        "Chasm Battle/Move/Move_Usage_Calculations.rb",
+        "Chasm Battle/Move/Move_Usage_DamageCalc.rb",
+        "Chasm Battle/Move Codes/MoveScoringHelpers.rb",
+        "Chasm Battle/DamageState.rb",
         "Chasm Battle/Pokemon/Pokemon_Move.rb",
         "Chasm Battle/Move/PokeBattle_Move.rb",
         "Chasm Battle/Move/Move_Usage.rb",
@@ -46,6 +56,11 @@ module PluginFiles
         "Chasm Battle/Move Codes/Move_Codes_FixedDamage.rb",
         "Chasm Battle/Move Codes/Move_Codes_HelpingHand.rb",
         "Chasm Battle/Move Codes/Move_Codes_MoveOrder.rb",
+        "Chasm Battle/Move Codes/Move_Codes_Misc.rb",
+        "Chasm Battle/Move Codes/Status Infliction/Move_Codes_StatusMisc.rb",
+        "Chasm Battle/Move Codes/Items/Move_Codes_ItemUse.rb",
+        "Chasm Battle/Move Codes/Stat changes/Move_Codes_TeamStatUp.rb",
+        "Chasm Battle/Abilities/Ability Event Handlers/Move End/UserAbilitiesEndOfMove.rb",
         "Chasm Battle/Battle/PokeBattle_Battle.rb",
         "Chasm Battle/Battle/PokeBattle_Catching.rb",
         "Chasm Battle/Battle/PokeBattle_Weather.rb",
@@ -70,6 +85,7 @@ module PluginFiles
         "Chasm Graphics and UI/Objects and windows/DrawText.rb",
         "Chasm Graphics and UI/Objects and windows/MessageConfig.rb",
         "Chasm Graphics and UI/Objects and windows/Messages.rb",
+        "Chasm Graphics and UI/Objects and windows/Text Entry/TextEntry.rb",
         "Chasm Graphics and UI/Objects and windows/FaceSpecs.rb",
         "Chasm Graphics and UI/Objects and windows/ShinyFaces.rb",
         "Chasm Graphics and UI/Objects and windows/Dialogue Labels/DialogueLabels.rb",
@@ -79,6 +95,7 @@ module PluginFiles
         "Chasm Graphics and UI/Objects and windows/Sprite Window/WindowskinInsets.rb",
         "Chasm Graphics and UI/Graphics Code/BitmapHueShifts.rb",
         "Chasm Graphics and UI/Menus/Move Tutoring/EggMoveTutor.rb",
+        "Chasm Graphics and UI/Menus/Battle guide/BattleGuideText.rb",
         "Chasm MasterDex/Config.rb",
         "Chasm MasterDex/Other.rb",
     ].freeze

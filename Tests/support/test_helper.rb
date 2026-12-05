@@ -21,6 +21,7 @@ if %w[1 all].include?(ENV["COVERAGE"])
 end
 
 require "minitest/autorun"
+require "minitest/mock"
 require_relative "harness_error"
 require_relative "runtime_stubs"
 require_relative "core_scripts"
@@ -29,14 +30,17 @@ require_relative "plugin_loader"
 require_relative "test_reset"
 require_relative "record_factories"
 require_relative "move_factory"
+require_relative "assertions"
 
 CoreScripts.load(File.join(repo_root, "Data", "Scripts.rxdata"), PluginFiles::CORE_SCRIPTS)
 require_relative "localisation_stubs"
 PluginLoader.load(repo_root, PluginFiles::PLUGIN_FILES)
 require_relative "test_battler"
 require_relative "test_battle"
+require_relative "weather_test_battle"
 
 TestReset.baseline = StateSnapshot.take
 Minitest::Test.include(TestReset)
 Minitest::Test.include(RecordFactories)
 Minitest::Test.include(MoveFactory)
+Minitest::Test.include(Assertions)

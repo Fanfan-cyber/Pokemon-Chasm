@@ -968,13 +968,13 @@ Pokemon = HYDREIGON,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,10,0,20,10
 Pokemon = PRIMARINA,70
-    Moves = ENCHANTINGSONG,SPARKLINGARIA,ICEBEAM,WEATHERBURST
+    Moves = ENCHANTINGSONG,SPARKLINGARIA,ICEBEAM,BUGBUZZ
     AbilityIndex = 0 # Tuned Out
-    Item = CHOICESPECS
+    Item = WISEGLASSES
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,0,11,20,9
 Pokemon = TOWERPODA,70
-    Moves = DRACOMETEOR,FLASHCANNON,DREAD,THUNDERBOLT
+    Moves = DRACOMETEOR,FLASHCANNON,TACHYONBEAM,THUNDERBOLT
     AbilityIndex = 0 # Stubborn
     Item = STRIKEVEST
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -986,7 +986,7 @@ Pokemon = GOTHITELLE,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,0,20,0,0,20
 Pokemon = FERROTHORN,70
-    Moves = IMPALINGSPIKE,POWERWHIP,LEECHSEED,SPIKES
+    Moves = IMPALINGSPIKE,POWERWHIP,LEECHSEED,STEALTHROCK
     AbilityIndex = 0 # Iron Barbs
     Item = LEFTOVERS
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -1781,7 +1781,7 @@ Pokemon = HUNTAIL,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,0,20,20,0
 Pokemon = THIEVUL,70
-    Moves = NIGHTCHILL,MOONGLOW,FLAMESPIKES,SWEETSELENE
+    Moves = LUNATICPULSE,MOONGLOW,FLAMESPIKES,SWEETSELENE
     AbilityIndex = 0 # Waning Willpower
     Item = LEFTOVERS
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def

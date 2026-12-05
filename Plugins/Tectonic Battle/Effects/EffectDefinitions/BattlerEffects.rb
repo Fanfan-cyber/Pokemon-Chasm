@@ -533,6 +533,9 @@ GameData::BattleEffect.register_effect(:Battler, {
     :id => :EncoreMove,
     :real_name => "Must Use",
     :type => :Move,
+    :disable_proc => proc do |battle, battler|
+        battle.pbDisplay(_INTL("{1}'s encore ended!", battler.pbThis))
+    end
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
