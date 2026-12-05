@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.6.1] - 2026-11-21
+
+### Added
+
+- Batch selection across pages, direct entry actions, and keyboard shortcuts.
+- Adjustable page size and column widths, scrolling table labels, and animated Pokémon icons and trainer sprites.
+- Project-specific move category graphics, individual flag editors for v21 and LBDS, and Pokémon references in Forms.
+- Automatic refresh for external PBS edits, with Cancel, Discard, and Overwrite choices when saving a conflict.
+
+### Changed
+
+- Matched Maker Studio's controls and theme, including a compact layout for narrower dialogs.
+- Improved keyboard navigation, reference autocomplete, field controls, and sprite previews.
+- Numbered records per file or across all files in the combined view, and sorted Pokémon stats by base stat total.
+
+### Fixed
+
+- Preserved pending edits when changing PBS type or Essentials version and blocked writes when source files cannot be read.
+- Fixed first-step history navigation and updated type icons as the field changes.
+
+### License
+
+PBS Editor now uses the Maker Studio Mod Free Distribution License. The mod
+and corresponding source are available free of charge. Earlier releases retain
+their published license terms.
+
 ## [1.6.0] - 2026-08-13
 
 ### Added
