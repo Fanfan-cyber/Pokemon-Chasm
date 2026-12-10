@@ -5494,9 +5494,9 @@ Pokemon = SCARAPACE,60
     Moves = SUPERPOWER,XSCISSOR,MACHPUNCH,FLY
     AbilityIndex = 1 # Power Pinch
 Pokemon = CHARIZARD,60
-    Moves = DRACOMETEOR,WILDFIREMELT,FLAMETHROWER,OVERHEAT
+    Moves = FROSTFIREBLAST,WILDFIREMELT,FLAMETHROWER,SCOUR
     AbilityIndex = 0 # Pure Rage
-    Item = FIREGEM
+    Item = POWERHERB
 #-------------------------------
 [SCHOOLKID_F4,Lucia]
 Pokemon = HGOODRA,60
@@ -5529,6 +5529,39 @@ Pokemon = FROSMOTH,60
 Pokemon = DURANT,60
     Moves = EARTHQUAKE,UTURN,IRONHEAD,CRUNCH
     AbilityIndex = 1 # Tunnel Maker
+#-------------------------------
+[RISINGSTAR_F,Penelope]
+Policies = RAIN_TEAM
+Pokemon = GOODRA,60
+    Moves = SLIMEBALL,DRAGONPULSE,PRESSURESTREAM,REST
+    AbilityIndex = 1 # Hydration
+Pokemon = ARMALDO,60
+    Moves = RAINSTORM,LIQUIDATION,LUNGE,ADAMANTINEPRESS
+    AbilityIndex = 1 # Swift Swim
+    Item = DAMPROCK
+Pokemon = ARAQUANID,60
+    Moves = CAVITATION,LEECHLIFE,CREEPINGSTRIKE,RAINSTORM
+    AbilityIndex = 1 # Water Bubble
+Pokemon = ARCHALUDON,60
+    Moves = BODYPRESS,DRAGONHAMMER,FLASHCANNON,THUNDER
+    AbilityIndex = 1 # Ionized Alloy
+    Item = STRIKEVEST
+#-------------------------------
+[COLLECTOR,Cocci]
+Pokemon = ORBEETLE,60
+    Moves = TERRORSWARM,RECOVER,MEMORYREMOVAL,CALMMIND
+    AbilityIndex = 1 # Hive Mind
+    Item = KEEBERRY
+Pokemon = DRAGAPULT,60
+    Moves = XSCISSOR,DREEPYBARRAGE,SIXFEETUNDER,ACROBATICS
+    AbilityIndex = 0 # Fascinate
+Pokemon = WORNET,60
+    Moves = MANYNEEDLE,SPASMICSTING,DRILLRUN,KNOCKOFF
+    AbilityIndex = 0 # Deep Sting
+    Item = BUGGEM
+Pokemon = MSEAKING,60
+    Moves = MEGAHORN,DRAGONHAMMER,HUMBLE,DRAGONDANCE
+    AbilityIndex = 1 # Unafraid
 #-------------------------------
 [LEADER_Samorn,Samorn]
 Policies = SAMORN
