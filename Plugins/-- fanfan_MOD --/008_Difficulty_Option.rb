@@ -48,7 +48,7 @@ Events.onTrainerPartyLoad += proc { |_sender, e| # Used for Pokemon Copying
   next unless trainer
   next if trainer.trainer_type == :ABSOL
   party = trainer.party
-  if party.length < $Trainer.party.length || TA.get(:copywhatever)
+  if party.length <= $Trainer.party.length || TA.get(:copywhatever)
     copied_pkmn = $Trainer.most_battled_pkmn(party)
     next unless copied_pkmn
     copied_pkmn.copied_level = copied_pkmn.level

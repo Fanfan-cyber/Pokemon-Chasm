@@ -1,1534 +1,754 @@
-﻿# To localize this text for a particular language, please
-# translate every second line of this file.
-[Map0]
-...
-...
-\i[TAROTAMULET_ACTIVE].....
-\i[TAROTAMULET_ACTIVE].....
-[Map1]
-[Map2]
-[Map3]
+﻿[Map3]
+Tranquill goes bye-bye...
+Tranquill goes bye-bye...
+
 [Map4]
-[Map5]
+You not only deserve a reward, but my hypothesis is that the avatar appeared when I had so many together in one place...
+You not only deserve a reward, but my hypothesis is that the avatar appeared when I had so many together in one place...
+My hypothesis is that the avatar appeared when I had too many Alolan Geodudes together in one place...
+My hypothesis is that the avatar appeared when I had too many Alolan Geodudes together in one place...
+
 [Map6]
-[Map7]
+The crate is emblazoned with the logo for a "Laverre City Manufacturing Co."
+The crate is emblazoned with the logo for a "Laverre City Manufacturing Co."
+Healing Center's uhh... to the west. So go off and do that now.
+Healing Center's uhh... to the west. So go off and do that now.
+I don’t think <i>they</i> ever were… never wanted to give up the power.
+I don’t think <i>they</i> ever were… never wanted to give up the power.
+
 [Map8]
-...
-...
-[Map9]
+I know this is asking a lot, but… can I borrow a Moon Stone from you?
+I know this is asking a lot, but… can I borrow a Moon Stone from you?
+
 [Map10]
-[Map11]
-[Map12]
+"Do some field work!", they said. "It'll look great on your CV!", they said.
+"Do some field work!", they said. "It'll look great on your CV!", they said.
+
 [Map13]
-[Map14]
-[Map15]
-[Map16]
-[Map17]
-[Map18]
-...
-...
-[Map19]
-...
-...
-[Map20]
-[Map21]
-[Map22]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
 [Map23]
-[Map24]
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
+
 [Map25]
-[Map26]
-[Map27]
-[Map28]
-[Map29]
-[Map30]
-[Map31]
-...
-...
-[Map32]
-[Map33]
+Being here has driven my thoughts to doubt and darker places than that. I have found no answers.
+Being here has driven my thoughts to doubt and darker places than that. I have found no answers.
+Sometimes they're just... somewhat off.
+Sometimes they're just... somewhat off.
+
 [Map34]
-...
-...
-[Map35]
-[Map36]
-[Map37]
+Dialogue here.
+Dialogue here.
+There's a PokeCenter down there, but its been taken over by some punks.
+There's a PokeCenter down there, but its been taken over by some punks.
+They probably wouldn't let a 'suit' like me use it...
+They probably wouldn't let a 'suit' like me use it...
+
 [Map38]
+What say you, my child?
+What say you, my child?
+
 [Map39]
-[Map40]
-[Map41]
-[Map42]
+It has a limited number of uses, but any nurse or other healer you meet will restore its supplies back up to full!
+It has a limited number of uses, but any nurse or other healer you meet will restore its supplies back up to full!
+
 [Map43]
-[Map44]
-[Map45]
-[Map46]
-[Map47]
-[Map48]
-...
-...
-[Map49]
-[Map50]
-[Map51]
-[Map52]
+You should keep active, it has a ton of health benefits.
+You should keep active, it has a ton of health benefits.
+
 [Map53]
-...
-...
-[Map54]
-[Map55]
+And Makyan battling is so fierce! It must be in such a rough and tumble region.
+And Makyan battling is so fierce! It must be in such a rough and tumble region.
+
 [Map56]
-[Map57]
-[Map58]
-[Map59]
-[Map60]
-...
-...
-[Map61]
+Ok, ok, I gotta stop using embarassing lines. Uhh...
+Ok, ok, I gotta stop using embarassing lines. Uhh...
+Hey. You're uhh... Cool?
+Hey. You're uhh... Cool?
+
 [Map62]
-[Map63]
-[Map64]
-[Map65]
+I'll have to visit the Move Relearner, so my Skitty can <imp>relearn</imp> Heal Bell.
+I'll have to visit the Move Relearner, so my Skitty can <imp>relearn</imp> Heal Bell.
+He's hanging in the Novo PokeCenter... and in practically every other PokeCenter, somehow.
+He's hanging in the Novo PokeCenter... and in practically every other PokeCenter, somehow.
+Ahhhh... that helps a lot. Thanks.
+Ahhhh... that helps a lot. Thanks.
+
 [Map66]
-[Map67]
-[Map68]
-[Map69]
-[Map70]
-[Map71]
-[Map72]
-[Map73]
-[Map74]
-[Map75]
+It has a tense expression, but it's shaking slightly.
+It has a tense expression, but it's shaking slightly.
+
 [Map76]
-[Map77]
+Here, take this. As a token of goodwill. I shouldn't be drinking caffeine anyways.
+Here, take this. As a token of goodwill. I shouldn't be drinking caffeine anyways.
+Just leave, ok?
+Just leave, ok?
+
 [Map78]
-...
-...
-[Map79]
-[Map80]
-[Map81]
+Oh, hey. Uh. Yeah. Secure the funding... zzz...
+Oh, hey. Uh. Yeah. Secure the funding... zzz...
+
 [Map82]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
 [Map83]
-[Map84]
-[Map85]
-[Map86]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
 [Map87]
-[Map88]
+Xatu is too cool! It doesn't need to cry out!
+Xatu is too cool! It doesn't need to cry out!
+Espurr cries out! Not because it's supposed to, but because it wants to!
+Espurr cries out! Not because it's supposed to, but because it wants to!
+Totodile gives you a blindingly-bright grin!
+Totodile gives you a blindingly-bright grin!
+Pancham cries out with a cocky attitude!
+Pancham cries out with a cocky attitude!
+
 [Map89]
-[Map90]
-[Map91]
-[Map92]
+What a waste of cash...
+What a waste of cash...
+
 [Map93]
-[Map94]
-[Map95]
-[Map96]
-[Map97]
-[Map98]
-[Map99]
-[Map100]
-[Map101]
-[Map102]
-[Map103]
-[Map104]
-[Map105]
-[Map106]
+A lot of Makya's caverns have been deemed unsafe for travel.
+A lot of Makya's caverns have been deemed unsafe for travel.
+
 [Map107]
-[Map108]
-[Map109]
-[Map110]
-[Map111]
-[Map112]
-[Map113]
-[Map114]
-[Map115]
-[Map116]
-[Map117]
-[Map118]
-[Map119]
-[Map120]
-[Map121]
-[Map122]
-[Map123]
-[Map124]
-[Map125]
-[Map126]
-[Map127]
-[Map128]
-[Map129]
-[Map130]
-[Map131]
-[Map132]
-[Map133]
-[Map134]
+Didn't even really expect to see Rafael again. He just kinda climbed down, patted me on the shoulder, and told me.
+Didn't even really expect to see Rafael again. He just kinda climbed down, patted me on the shoulder, and told me.
+
 [Map135]
+This place always seems to draw in those on great journeys. I take advantage of that to watch history first-hand.
+This place always seems to draw in those on great journeys. I take advantage of that to watch history first-hand.
 [Map136]
-...
-...
-[Map137]
-[Map138]
-...
-...
-[Map139]
-[Map140]
-[Map141]
-[Map142]
-[Map143]
-[Map144]
-[Map145]
-[Map146]
-[Map147]
-[Map148]
-[Map149]
-[Map150]
-[Map151]
-[Map152]
-[Map153]
-[Map154]
+I believe Lambert also has a Croagunk. Or... two of them?
+I believe Lambert also has a Croagunk. Or... two of them?
+
 [Map155]
-...
-...
-[Map156]
-[Map157]
-[Map158]
-[Map159]
-...
-...
-[Map160]
-[Map161]
-[Map162]
-[Map163]
-[Map164]
-[Map165]
-[Map166]
-[Map167]
-...
-...
-[Map168]
-[Map169]
-[Map170]
-[Map171]
-[Map172]
-[Map173]
-[Map174]
-[Map175]
-[Map176]
-[Map177]
-[Map178]
-[Map179]
-[Map180]
-[Map181]
-[Map182]
-[Map183]
+Pssst...
+Pssst...
+Bence and Zoé... Zence... Boé...
+Bence and Zoé... Zence... Boé...
+Hmm... should I go make a different team? Agh, I'm not sure...
+Hmm... should I go make a different team? Agh, I'm not sure...
+
 [Map184]
-[Map185]
-[Map186]
-...
-...
-[Map187]
-...
-...
-[Map188]
-[Map189]
-...
-...
-[Map190]
-[Map191]
-[Map192]
-[Map193]
-[Map194]
-...
-...
+If you wanted to, you could probably use it to carve someone's name onto the table.
+If you wanted to, you could probably use it to carve someone's name onto the table.
+
 [Map195]
-[Map196]
-[Map197]
-[Map198]
-[Map199]
-[Map200]
-[Map201]
-[Map202]
-[Map203]
-.........
-.........
-[Map204]
-[Map205]
-[Map206]
-[Map207]
-[Map208]
-[Map209]
-[Map210]
-[Map211]
-...
-...
-[Map212]
-...
-...
-[Map213]
+Ugh... nothing to do but crash at home, I guess.
+Ugh... nothing to do but crash at home, I guess.
+
 [Map214]
-...
-...
-[Map215]
-[Map216]
-...
-...
-[Map217]
-[Map218]
-[Map219]
-[Map220]
-[Map221]
-[Map222]
-[Map223]
-...
-...
-[Map224]
-[Map225]
-[Map226]
-[Map227]
-[Map228]
-...
-...
+Rock doggy... no...
+Rock doggy... no...
+
 [Map229]
-[Map230]
-[Map231]
-[Map232]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
 [Map233]
-[Map234]
-[Map235]
-[Map236]
-[Map237]
-[Map238]
-...
-...
-[Map239]
-[Map240]
-[Map241]
-[Map242]
-[Map243]
-[Map244]
-[Map245]
-[Map246]
-[Map247]
-[Map248]
-[Map249]
-[Map250]
-[Map251]
-[Map252]
-[Map253]
-[Map254]
-[Map255]
-[Map256]
-[Map257]
-[Map258]
-[Map259]
-[Map260]
-[Map261]
-[Map262]
-[Map263]
-[Map264]
-[Map265]
-[Map266]
-[Map267]
-[Map268]
-[Map269]
-[Map270]
-[Map271]
-[Map272]
+We had some pretty uh...interesting scenarios before that policy.
+We had some pretty uh...interesting scenarios before that policy.
+
 [Map273]
-[Map274]
-[Map275]
-[Map276]
-[Map277]
-[Map278]
-[Map279]
-[Map280]
-[Map281]
-[Map282]
-[Map283]
-[Map284]
-[Map285]
-[Map286]
-[Map287]
-[Map288]
-[Map289]
-[Map290]
-[Map291]
-[Map292]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
 [Map293]
-[Map294]
-...
-...
-[Map295]
-[Map296]
-[Map297]
-[Map298]
-[Map299]
-[Map300]
-[Map301]
-[Map302]
-[Map303]
-[Map304]
-[Map305]
-[Map306]
-[Map307]
-[Map308]
-[Map309]
-[Map310]
-[Map311]
-[Map312]
-[Map313]
-[Map314]
-[Map315]
-[Map316]
-[Map317]
-[Map318]
-[Map319]
-[Map320]
-[Map321]
-[Map322]
-[Map323]
-[Map324]
-[Map325]
-[Map326]
-...
-...
-[Map327]
-[Map328]
-[Map329]
-[Map330]
-[Map331]
-[Map332]
-[Map333]
-[Map334]
-[Map335]
-[Map336]
-[Map337]
+Our Pokemon couldn't beat yours?!
+Our Pokemon couldn't beat yours?!
+
 [Map338]
-[Map339]
-[Map340]
-[Map341]
-[Map342]
-[Map343]
-...
-...
-[Map344]
-[Map345]
-[Map346]
-[Map347]
-[Map348]
-[Map349]
-[Map350]
-[Map351]
-[Map352]
-[Map353]
-[Map354]
-[Map355]
-[Map356]
-[Map357]
-[Map358]
-[Map359]
-[Map360]
-[Map361]
-[Map362]
-...
-...
-[Map363]
-[Map364]
-[Map365]
-[Map366]
-[Map367]
-[Map368]
-[Map369]
-[Map370]
-[Map371]
-[Map372]
-[Map373]
-[Map374]
-[Map375]
-[Map376]
-[Map377]
-[Map378]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
 [Map379]
-[Map380]
-[Map381]
-[Map382]
-[Map383]
-[Map384]
-[Map385]
-[Map386]
-[Map387]
-[Map388]
-[Map389]
-[Map390]
-[Map391]
-[Map392]
-[Map393]
-[Map394]
-[Map395]
-[Map396]
+If only I could foresee what Pokemon you used...
+If only I could foresee what Pokemon you used...
+...You see a reflection, and not the future. Disappointing, right?!
+...You see a reflection, and not the future.  Disappointing, right?!
+
 [Map397]
-[Map398]
+Lemme just... write that all down myself...
+Lemme just... write that all down myself...
+
 [Map399]
-[Map400]
-[Map401]
-...
-...
-[Map402]
-[Map403]
+Uh... if you do... come back here and I'll give you something in return.
+Uh... if you do... come back here and I'll give you something in return.
+
 [Map404]
-[Map405]
-[Map406]
-[Map407]
-[Map408]
-[Map409]
-[Map410]
-[Map411]
-[Map412]
-[Map413]
-[Map414]
-...
-...
-[Map415]
-[Map416]
-[Map417]
-[Map418]
-[Map419]
-[Map420]
-[Map421]
-[Map422]
-[Map423]
-[Map424]
-[Map425]
-[Map426]
-[Map427]
-[Map428]
-[Map429]
+W-what...? No... I... I don't think so.
+W-what...? No... I... I don't think so.
+
 [Map430]
-[Map431]
-[Map432]
-[Map433]
-[Map434]
-[Map435]
-[Map436]
-[Map437]
-[Map438]
-[Map439]
-[Map440]
-[Map441]
-[Map442]
-[Map443]
-[Map444]
-[Map445]
-[Map446]
-[Map447]
-[Map448]
-[Map449]
-...
-...
-[Map450]
-...
-...
-[Map451]
-[Map452]
-[Map453]
-[Map454]
+O-Oriel...?
+O-Oriel...?
+
 [Map455]
+Dialogue here.
+Dialogue here.
+DIALOGUE HERE
+DIALOGUE HERE
+
 [Map456]
-[1]
-[2]
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+
+[Map457]
+This dynamite was meant to clear rubble in Velenz.
+This dynamite was meant to clear rubble in Velenz.
+With all the chaos, I knew they wouldn't notice if a couple sticks went missing.
+With all the chaos, I knew they wouldn't notice if a couple sticks went missing.
+$12k for 3 sticks, that's my first and only offer.
+$12k for 3 sticks, that's my first and only offer.
+Jeeze, it's like people don't respect graft anymore.
+Jeeze, it's like people don't respect graft anymore.
+My side-gig really is boomin'!
+My side-gig really is boomin'!
+You hand over $12,000 in exchange.
+You hand over $12,000 in exchange.
+Alright, gotta return to my shift watchin' that stupid ghost town.
+Alright, gotta return to my shift watchin' that stupid ghost town.
+Not like anything's gonna happen.
+Not like anything's gonna happen.
+I don't see the cash on ya. No tricks, now!
+I don't see the cash on ya. No tricks, now!
+
 [3]
-[4]
-A
-A
-50%
-50%
-B
-B
-C
-C
-D
-D
-E
-E
-F
-F
-G
-G
-H
-H
-I
-I
-J
-J
-K
-K
-L
-L
-M
-M
-N
-N
-O
-O
-P
-P
-Q
-Q
-R
-R
-S
-S
-T
-T
-U
-U
-V
-V
-W
-W
-X
-X
-Y
-Y
-Z
-Z
-?
-?
-!
-!
-10%
-10%
+It has a very soft body. If it starts to roll, it will bounce all over and be impossible to stop.
+It has a very soft body. If it starts to roll, it will bounce all over and be impossible to stop.
+It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.
+It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.
+To brush up on its fighting skills, it will challenge anyone. It has a very strong competitive spirit.
+To brush up on its fighting skills, it will challenge anyone. It has a very strong competitive spirit.
+It has a steel-hard body. It intimidates foes by upraising its eye-patterned pincers.
+It has a steel-hard body. It intimidates foes by upraising its eye-patterned pincers.
+It has a timid nature. If it is startled, the flames on its back burn more vigorously.
+It has a timid nature. If it is startled, the flames on its back burn more vigorously.
+It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.
+It has a secret, devastating move. It rubs its blazing fur together to cause huge explosions.
+Although it has a large body, it is quite skilled at climbing trees. It eats and sleeps in the treetops.
+Although it has a large body, it is quite skilled at climbing trees. It eats and sleeps in the treetops.
+Once it becomes an adult, it has a tendency to let its comrades plant footprints on its back.
+Once it becomes an adult, it has a tendency to let its comrades plant footprints on its back.
+It has a very tenacious nature. Its acute sense of smell lets it chase a chosen prey without ever losing track.
+It has a very tenacious nature. Its acute sense of smell lets it chase a chosen prey without ever losing track.
+It has a mischievous spirit. If it spots an angler, it will tug on the fishing line to interfere.
+It has a mischievous spirit. If it spots an angler, it will tug on the fishing line to interfere.
+It has a psychic power that enables it to distort the space around it and see into the future.
+It has a psychic power that enables it to distort the space around it and see into the future.
+It was generated from a fossil dug out of a layer of clay that was older than anyone knows. It has a sturdy face.
+It was generated from a fossil dug out of a layer of clay that was older than anyone knows. It has a sturdy face.
+Though it has a gentle disposition, it's also very strong. It will quickly freeze the snowball on its head before going for a headbutt.
+Though it has a gentle disposition, it's also very strong. It will quickly freeze the snowball on its head before going for a headbutt.
+It has a body and heart of steel. It worked with its allies to punish people when they hurt Pokémon.
+It has a body and heart of steel. It worked with its allies to punish people when they hurt Pokémon.
+This is an ancient Pokémon, revived in modern times. It has a violent disposition, and it'll tear apart anything it gets between its hefty jaws.
+This is an ancient Pokémon, revived in modern times. It has a violent disposition, and it'll tear apart anything it gets between its hefty jaws.
+
 [5]
+Hazard Claw
+Hazard Claw
+Noxious Barbs
+Noxious Barbs
+Dustbowl
+Dustbowl
+Sand Surge
+Sand Surge
+Gormandize
+Gormandize
+Mountain Crush
+Mountain Crush
+Entomb
+Entomb
+Well Wishes
+Well Wishes
+Inure
+Inure
+Tachyon Beam
+Tachyon Beam
+Lunatic Pulse
+Lunatic Pulse
+Primeval Bird's-Eye View
+Primeval Bird's-Eye View
+
 [6]
-[7]
+The user approaches the target, then steals its item. Items stolen from wild Pokémon are stored.
+The user approaches the target, then steals its item. Items stolen from wild Pokémon are stored.
+The user growls, scaring nearby foes. This lowers each target's Attack by two steps.
+The user growls, scaring nearby foes. This lowers each target's Attack by two steps.
+The user leers at nearby foes with sharp eyes. This lowers each target's Defense by two steps.
+The user leers at nearby foes with sharp eyes. This lowers each target's Defense by two steps.
+The user intimidates all nearby foes. This lowers each target's Attack and Sp. Atk by two steps.
+The user intimidates all nearby foes. This lowers each target's Attack and Sp. Atk by two steps.
+The user yawns, making the target drowsy. It'll fall asleep at the end of the next turn.
+The user yawns, making the target drowsy. It'll fall asleep at the end of the next turn.
+The user coaches its ally Pokémon, raising its Attack and Defense by two steps.
+The user coaches its ally Pokémon, raising its Attack and Defense by two steps.
+The user traps itself into the battle and raises all of its stats by two steps.
+The user traps itself into the battle and raises all of its stats by two steps.
+Nearby Pokémon are drenched in an odd liquid. This lowers each poisoned target's Attack, Sp. Atk, and Speed by three steps.
+Nearby Pokémon are drenched in an odd liquid. This lowers each poisoned target's Attack, Sp. Atk, and Speed by three steps.
+Gravity is intensified for five turns, grounding all Pokémon, doubling weight, and doubling all move Accuracy.
+Gravity is intensified for five turns, grounding all Pokémon, doubling weight, and doubling all move Accuracy.
+The user raises its Sp. Atk and Sp. Def by two steps, and Speed by one step.
+The user raises its Sp. Atk and Sp. Def by two steps, and Speed by one step.
+The user rolls over its foe, crushing it. This has a 40% chance to lower Defense.
+The user rolls over its foe, crushing it. This has a 40% chance to lower Defense.
+Weaves a sticky net around the opposing team, a hazard which lowers Speed by two steps upon switching in.
+Weaves a sticky net around the opposing team, a hazard which lowers Speed by two steps upon switching in.
+The user beats the target with a bone containing a spirit. This lowers its Defense by three steps.
+The user beats the target with a bone containing a spirit. This lowers its Defense by three steps.
+The user rotates, centering the hex nut in its chest, and then strikes twice. Each hit has a 30% chance to flinch the target.
+The user rotates, centering the hex nut in its chest, and then strikes twice. Each hit has a 30% chance to flinch the target.
+The target is hit with wings of steel. This has a 30% chance to raise Defense.
+The target is hit with wings of steel. This has a 30% chance to raise Defense.
+A spray of bubbles is jetted at the target. This has a 20% chance to lower its Speed.
+A spray of bubbles is jetted at the target. This has a 20% chance to lower its Speed.
+The user releases cotton-like spores that cling to all foes nearby. This lowers each target's Speed by four steps.
+The user releases cotton-like spores that cling to all foes nearby. This lowers each target's Speed by four steps.
+The user captures and attacks foes by using an electric net. This lowers each target's Speed by two steps.
+The user captures and attacks foes by using an electric net. This lowers each target's Speed by two steps.
+The user casts a horrible spell on the opponent. This removes 4 PP from its last used move.
+The user casts a horrible spell on the opponent. This removes 4 PP from its last used move.
+The user goes to sleep to fully restore its HP and heal any non-volatile status conditions.
+The user goes to sleep to fully restore its HP and heal any non-volatile status conditions.
+The user swings its tail wildly at opposing Pokémon. This lowers each target's Attack or Sp. Atk (whichever is higher) by two steps.
+The user swings its tail wildly at opposing Pokémon. This lowers each target's Attack or Sp. Atk (whichever is higher) by two steps.
+The user exhales a mighty gust that inflicts damage. This has a 50% chance to numb.
+The user exhales a mighty gust that inflicts damage. This has a 50% chance to numb.
+The user attacks with apocalyptic light. This ignores the target's ability. Changes Necrozma's form upon use.
+The user attacks with apocalyptic light. This ignores the target's ability. Changes Necrozma's form upon use.
+Hits once for each party Pokémon. Deals more damage based on each party member's Attack.
+Hits once for each party Pokémon. Deals more damage based on each party member's Attack.
+The user transforms its wrath into a fire-like aura to attack. This has a 50% chance to flinch each target.
+The user transforms its wrath into a fire-like aura to attack. This has a 50% chance to flinch each target.
+Traps the user and target until either of them faint or switch out.
+Traps the user and target until either of them faint or switch out.
+The user slaps the target to knock off its item.
+The user slaps the target to knock off its item.
+The user attacks with a pillar of dark light. This ignores the target's ability.
+The user attacks with a pillar of dark light. This ignores the target's ability.
+The user engages the target in a head-to-head fight. The damage is based on the target's Attack rather than its Defense.
+The user engages the target in a head-to-head fight. The damage is based on the target's Attack rather than its Defense.
+The user chooses between the three most recent moves used by the opposing team, and uses that move itself.
+The user chooses between the three most recent moves used by the opposing team, and uses that move itself.
+The user dazzles nearby foes with light. This lowers each target's Sp. Atk by two steps.
+The user dazzles nearby foes with light. This lowers each target's Sp. Atk by two steps.
+The user gifts the target a bad egg. This move deals 50 damage. The user's HP is restored by 100% of the damage dealt.
+The user gifts the target a bad egg. This move deals 50 damage. The user's HP is restored by 100% of the damage dealt.
+The user suddenly falls asleep for one turn, making enemies drop their guard, lowering each target's Defense and Sp. Def by four steps.
+The user suddenly falls asleep for one turn, making enemies drop their guard, lowering each target's Defense and Sp. Def by four steps.
+The user warms up by treating the target as a punching bag, damaging it and raising Attack by two steps.
+The user warms up by treating the target as a punching bag, damaging it and raising Attack by two steps.
+The user conjures up the past, transforming the target into its previous evolutionary form.
+The user conjures up the past, transforming the target into its previous evolutionary form.
+The user forms its excitement into a lash with a 20% chance of raising the user's Sp. Atk.
+The user forms its excitement into a lash with a 20% chance of raising the user's Sp. Atk.
+The user raises all of its stats by two steps. Fails unless a foe fainted last turn.
+The user raises all of its stats by two steps. Fails unless a foe fainted last turn.
+The user releases a potent venom through its claws, numbing the target.
+The user releases a potent venom through its claws, numbing the target.
+This poisons the target. If the target is already poisoned, the poison worsens and its Speed is lowered.
+This poisons the target. If the target is already poisoned, the poison worsens and its Speed is lowered.
+The target is given a Black Sludge, replacing its item if any.
+The target is given a Black Sludge, replacing its item if any.
+For five turns, Pokémon on the opposing side take 30% more move damage and cannot heal. Only usable in sandstorm.
+For five turns, Pokémon on the opposing side take 30% more move damage and cannot heal. Only usable in sandstorm.
+The user uses all its might to attack its opponent, forcing the user to use Rest on its next turn.
+The user uses all its might to attack its opponent, forcing the user to use Rest on its next turn.
+The user attacks by hurling a blob of mud. This has a 20% chance to lower Speed.
+The user attacks by hurling a blob of mud. This has a 20% chance to lower Speed.
+The user shapes primal clay to heal a nearby ally for its max HP. This can overheal. The user is exhausted on the next turn.
+The user shapes primal clay to heal a nearby ally for its max HP. This can overheal. The user is exhausted on the next turn.
+The user churns the ground underneath the target, entangling it in plant matter. This has a 30% chance to leech.
+The user churns the ground underneath the target, entangling it in plant matter. This has a 30% chance to leech.
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. This has a 30% chance to burn.
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. This has a 30% chance to burn.
+The user tramples the target. This has a 20% chance to lower Speed.
+The user tramples the target. This has a 20% chance to lower Speed.
+Stress cracks form underneath the target, blasting it with volcanic ash. This has a 40% chance to lower Sp. Def.
+Stress cracks form underneath the target, blasting it with volcanic ash. This has a 40% chance to lower Sp. Def.
+The user slams the target with its rock-hard body.
+The user slams the target with its rock-hard body.
+The user weakens the target's bones, making it fracture. It deals 33% less damage.
+The user weakens the target's bones, making it fracture. It deals 33% less damage.
+Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
+Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
+The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
+The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
+The user drops a single piece of solid bedrock on the target, fracturing it.
+The user drops a single piece of solid bedrock on the target, fracturing it.
+The user crushes the surrounding area, destroying all hazards and active rooms. The user takes 33% recoil.
+The user crushes the surrounding area, destroying all hazards and active rooms. The user takes 33% recoil.
+The user afflicts the target by turning its skin into stone. This has a 30% chance to fracture it.
+The user afflicts the target by turning its skin into stone. This has a 30% chance to fracture it.
+Large boulders are hurled at the foes to inflict damage. This has a 30% chance to fracture each target.
+Large boulders are hurled at the foes to inflict damage. This has a 30% chance to fracture each target.
+The user attacks with shards from its rocky mane. For the next three turns, the Pokémon in the targeted slot loses 1/8th of its max HP.
+The user attacks with shards from its rocky mane. For the next three turns, the Pokémon in the targeted slot loses 1/8th of its max HP.
+The user makes the target have an allergic reaction. This lowers its Speed by three steps.
+The user makes the target have an allergic reaction. This lowers its Speed by three steps.
+The user crushes the target with a hardened carapace. This has a 30% chance to lower Defense.
+The user crushes the target with a hardened carapace. This has a 30% chance to lower Defense.
+This lowers each foes' Attack and Sp. Atk. All foes' moves get redirected to the user this turn.
+This lowers each foes' Attack and Sp. Atk. All foes' moves get redirected to the user this turn.
+The user makes a plea for survival, halving the damage its side takes from non-attack sources for ten turns.
+The user makes a plea for survival, halving the damage its side takes from non-attack sources for ten turns.
+Avenging bugs everywhere, the user crushes the target. This has a 20% chance to lower Defense.
+Avenging bugs everywhere, the user crushes the target. This has a 20% chance to lower Defense.
+Disables the target's last used move for four turns, then lowers a relevant stat on it by four steps.
+Disables the target's last used move for four turns, then lowers a relevant stat on it by four steps.
+The user loses 25% of its max HP to curse the target, losing 25% of its max HP each turn.
+The user loses 25% of its max HP to curse the target, losing 25% of its max HP each turn.
+The user soothes the target, lowering its Speed by four steps. If in hail, it also becomes drowsy.
+The user soothes the target, lowering its Speed by four steps. If in hail, it also becomes drowsy.
+The user sacrifices 25% of its HP to put the target in an early grave, cursing and fracturing it.
+The user sacrifices 25% of its HP to put the target in an early grave, cursing and fracturing it.
+The target begins transforming into gold. It loses 1/8th HP every turn, scattering ten times as many coins as health lost.
+The target begins transforming into gold. It loses 1/8th HP every turn, scattering ten times as many coins as health lost.
+The user licks the target, numbing it, or cursing it if it's already numbed.
+The user licks the target, numbing it, or cursing it if it's already numbed.
+The user suffocates the target by sucking the air from its lungs. Can random critical hit.
+The user suffocates the target by sucking the air from its lungs. Can random critical hit.
+The user snips the target's connection to life in order to curse it, losing 25% of its max HP each turn.
+The user snips the target's connection to life in order to curse it, losing 25% of its max HP each turn.
+The user thins the air around the target, depriving it of oxygen. Can random critical hit.
+The user thins the air around the target, depriving it of oxygen. Can random critical hit.
+The user rips into the target's soul, dealing damage through its Sp. Def rather than its Defense.
+The user rips into the target's soul, dealing damage through its Sp. Def rather than its Defense.
+A large spike is shot at the target. If this causes the target to faint, a hazard layer of Spikes is set on the ground beneath it.
+A large spike is shot at the target. If this causes the target to faint, a hazard layer of Spikes is set on the ground beneath it.
+The user lines up shards before attacking. If hit by a foe's special move, lays a hazard layer of Spikes at its feet.
+The user lines up shards before attacking. If hit by a foe's special move, lays a hazard layer of Spikes at its feet.
+The user heals itself by half of its max HP. This extends the current weather by one turn.
+The user heals itself by half of its max HP. This extends the current weather by one turn.
+Hits once for each party Pokémon. Deals more damage based on each party member's Sp. Atk.
+Hits once for each party Pokémon. Deals more damage based on each party member's Sp. Atk.
+The user drags the target into the water with a heavy anchor. It becomes waterlogged.
+The user drags the target into the water with a heavy anchor. It becomes waterlogged.
+Guaranteed to critical hit if the target has stat step changes. The target is cleansed, reseting its stat changes.
+Guaranteed to critical hit if the target has stat step changes. The target is cleansed, reseting its stat changes.
+A lance of fire pierces the target from above, lowering its Sp. Atk. Can random critical hit, and does so twice as often.
+A lance of fire pierces the target from above, lowering its Sp. Atk. Can random critical hit, and does so twice as often.
+The user explodes itself into the target. The target is harmed, but also its Speed is raised.
+The user explodes itself into the target. The target is harmed, but also its Speed is raised.
+The user creates a bubble to shield its ally. The next time it's hit, 50% of the move damage is instead dealt back as recoil.
+The user creates a bubble to shield its ally. The next time it's hit, 50% of the move damage is instead dealt back as recoil.
+A blast of bubbles is shot at the target. This has a 20% chance to lower Speed.
+A blast of bubbles is shot at the target. This has a 20% chance to lower Speed.
+The user struggles in the water, splashing it onto the target. It becomes waterlogged.
+The user struggles in the water, splashing it onto the target. It becomes waterlogged.
+The user opens a spring to blast the target, also forming an Aqua Ring around itself, healing 10% HP per turn.
+The user opens a spring to blast the target, also forming an Aqua Ring around itself, healing 10% HP per turn.
+The user rips the target, lowering its Defense by two steps. After attacking, the user switches out.
+The user rips the target, lowering its Defense by two steps. After attacking, the user switches out.
+The user rests in a riverbed, restoring its HP by half of max, and forming an Aqua Ring around itself, healing 10% HP per turn.
+The user rests in a riverbed, restoring its HP by half of max, and forming an Aqua Ring around itself, healing 10% HP per turn.
+The user communes with all the world's water, waterlogging the target and forming an Aqua Ring around itself, healing 10% HP per turn.
+The user communes with all the world's water, waterlogging the target and forming an Aqua Ring around itself, healing 10% HP per turn.
+The user attacks with a wave of murky water, which hits all near foes and lowers each target's Speed by two steps.
+The user attacks with a wave of murky water, which hits all near foes and lowers each target's Speed by two steps.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of its max HP.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of its max HP.
+The user attacks the target using graceful fluid movements, also forming an Aqua Ring around itself, healing 10% HP per turn.
+The user attacks the target using graceful fluid movements, also forming an Aqua Ring around itself, healing 10% HP per turn.
+Flowers bloom with intensity, damaging the target and raising the user's Sp. Atk by two steps.
+Flowers bloom with intensity, damaging the target and raising the user's Sp. Atk by two steps.
+The user fires a bolt of life energy at the target. This has a 20% chance to raise Sp. Atk.
+The user fires a bolt of life energy at the target. This has a 20% chance to raise Sp. Atk.
+The user uses its feet to pierce the foe. This has a 10% chance of leeching.
+The user uses its feet to pierce the foe. This has a 10% chance of leeching.
+The target eats a strange seed. It becomes numbed if faster than the user, or leeched if slower.
+The target eats a strange seed. It becomes numbed if faster than the user, or leeched if slower.
+Saps an enemy lured into its jaws. If it hits the user this turn, the user's HP is restored by 66% the damage dealt.
+Saps an enemy lured into its jaws. If it hits the user this turn, the user's HP is restored by 66% the damage dealt.
+The user whips its legs into the target like a plant. This has a 10% chance of leeching.
+The user whips its legs into the target like a plant. This has a 10% chance of leeching.
+The user and the target pit their energy against one another. The damage is based on the target's Sp. Atk rather than its Sp. Def.
+The user and the target pit their energy against one another. The damage is based on the target's Sp. Atk rather than its Sp. Def.
+The user wraps its body in electricity and crashes into the target. The user also takes 20% recoil.
+The user wraps its body in electricity and crashes into the target. The user also takes 20% recoil.
+The user slashes all opposing Pokémon with tendrils of electricity, lowering each target's Attack by two steps.
+The user slashes all opposing Pokémon with tendrils of electricity, lowering each target's Attack by two steps.
+The user dances to heal an ally by half of its max HP. It's cured of any non-volatile status conditions.
+The user dances to heal an ally by half of its max HP. It's cured of any non-volatile status conditions.
+The target is pranked by an electric jolt. It is taunted and unable to use status moves for three turns.
+The target is pranked by an electric jolt. It is taunted and unable to use status moves for three turns.
+The user dances to encourage its ally. Its attacks this turn will be critical hits.
+The user dances to encourage its ally. Its attacks this turn will be critical hits.
+An electrified cloud zaps the target, lowering its Speed. This has a 50% chance to flinch the target.
+An electrified cloud zaps the target, lowering its Speed. This has a 50% chance to flinch the target.
+The user rocks out by using each Sound-based move it knows. Only one use per battle.
+The user rocks out by using each Sound-based move it knows. Only one use per battle.
+Splits off a section of the target's psyche. This disables its last used move for five turns.
+Splits off a section of the target's psyche. This disables its last used move for five turns.
+The user swings its pendulum to cure a statused target, but make it fall into a deep sleep.
+The user swings its pendulum to cure a statused target, but make it fall into a deep sleep.
+The target is hit by a weak telekinetic force. This has a 20% chance to lower Sp. Def.
+The target is hit by a weak telekinetic force. This has a 20% chance to lower Sp. Def.
+Pierces the mind of the target, inflicting doubt in its abilities, guaranteeing a critical hit on foes with boosted stats.
+Pierces the mind of the target, inflicting doubt in its abilities, guaranteeing a critical hit on foes with boosted stats.
+The target is scrutinized, damaging its psyche. Can random critical hit.
+The target is scrutinized, damaging its psyche. Can random critical hit.
+The user imparts knowledge on its ally Pokémon, raising its Sp. Atk and Sp. Def by two steps.
+The user imparts knowledge on its ally Pokémon, raising its Sp. Atk and Sp. Def by two steps.
+The user chills all near foes so severely that their Speed becomes zero.
+The user chills all near foes so severely that their Speed becomes zero.
+An aurora borealis flashes brightly at the target, lowering its Attack. Always goes first.
+An aurora borealis flashes brightly at the target, lowering its Attack. Always goes first.
+The user summons a wind that drains vitality from all nearby foes. This has a 20% chance to frostbite.
+The user summons a wind that drains vitality from all nearby foes. This has a 20% chance to frostbite.
+The user freezes the target in place, dealing damage and minimizing its Speed and Evasion.
+The user freezes the target in place, dealing damage and minimizing its Speed and Evasion.
+Injects supercold liquid into the target, damaging it and halving all future healing.
+Injects supercold liquid into the target, damaging it and halving all future healing.
+The user readies for the harshest environments. The next three hits against it cannot be super effective or hyper effective.
+The user readies for the harshest environments. The next three hits against it cannot be super effective or hyper effective.
+The user raises its Attack and Defense by two steps, and Speed by one step.
+The user raises its Attack and Defense by two steps, and Speed by one step.
+The user makes the target trip into a huge pile of snow, damaging it and summoning hail for eight turns.
+The user makes the target trip into a huge pile of snow, damaging it and summoning hail for eight turns.
+The user spits digestive juices at the target, destroying its held item.
+The user spits digestive juices at the target, destroying its held item.
+The user slashes the foe with disastrous power. During eclipse, the target becomes burned or frostbitten, depending on its stats.
+The user slashes the foe with disastrous power. During eclipse, the target becomes burned or frostbitten, depending on its stats.
+Exhales magical fumes with a 30% chance to burn or frostbite the target depending on its stats.
+Exhales magical fumes with a 30% chance to burn or frostbite the target depending on its stats.
+The user charges, then attacks on the second turn. This burns or frostbites the target depending on its stats.
+The user charges, then attacks on the second turn. This burns or frostbites the target depending on its stats.
+The user strikes from swampy ground like a serpent. This has a 50% chance to waterlog.
+The user strikes from swampy ground like a serpent. This has a 50% chance to waterlog.
+The user looms over the target with awful menace, lowering its highest stat by four steps.
+The user looms over the target with awful menace, lowering its highest stat by four steps.
+The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
+The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
+The user insults the target using a compliment. This raises its Attack and Sp. Atk by three steps, but it hurts itself in confusion.
+The user insults the target using a compliment. This raises its Attack and Sp. Atk by three steps, but it hurts itself in confusion.
+The user sacrifices its ally to cover all near foes in total darkness, making them drowsy. Fails if the user has no ally.
+The user sacrifices its ally to cover all near foes in total darkness, making them drowsy. Fails if the user has no ally.
+If the target is the last able member of its party, this attack's power is doubled.
+If the target is the last able member of its party, this attack's power is doubled.
+The user tries to pick off a weak target. After damage, if the target is below 25% HP, it instantly faints.
+The user tries to pick off a weak target. After damage, if the target is below 25% HP, it instantly faints.
+The user raises all of its stats by two steps. Fails unless a foe is below half health.
+The user raises all of its stats by two steps. Fails unless a foe is below half health.
+The target is struck by a pulse of insane thoughts. During moonglow, the target also hits itself in confusion.
+The target is struck by a pulse of insane thoughts. During moonglow, the target also hits itself in confusion.
+The user tries to surprise-attack the target. Cannot miss in moonglow. Can random critical hit, and does so twice as often.
+The user tries to surprise-attack the target. Cannot miss in moonglow. Can random critical hit, and does so twice as often.
+The user slashes all around itself, creating deep scars on all nearby foes. This lowers each target's Attack.
+The user slashes all around itself, creating deep scars on all nearby foes. This lowers each target's Attack.
+Stares harshly, dealing double damage if the target hurts the user this turn. Only usable on the first turn.
+Stares harshly, dealing double damage if the target hurts the user this turn. Only usable on the first turn.
+The user submerges the target in water, then bludgeons it repeatedly. This has a 10% chance to waterlog.
+The user submerges the target in water, then bludgeons it repeatedly. This has a 10% chance to waterlog.
+The user sings with reckless abandon, annoying the target. This has a 10% chance to dizzy.
+The user sings with reckless abandon, annoying the target. This has a 10% chance to dizzy.
+Leeches the target by kissing it with its thin mouth.
+Leeches the target by kissing it with its thin mouth.
+The user dances in tune with a dreamlike energy, raising its Sp. Atk by four steps.
+The user dances in tune with a dreamlike energy, raising its Sp. Atk by four steps.
+The user hopes for bad luck, jinxing the target. Attacks against it crit and pierce protection.
+The user hopes for bad luck, jinxing the target. Attacks against it crit and pierce protection.
+The user raises its Sp. Atk and Defense by two steps and maximizes its Accuracy. User becomes Flying-type.
+The user raises its Sp. Atk and Defense by two steps and maximizes its Accuracy. User becomes Flying-type.
+
 [8]
+Terrain Sealants
+Terrain Sealants
+Power Keys
+Power Keys
+Energy Keys
+Energy Keys
+Grandmaster Scrolls
+Grandmaster Scrolls
+
 [9]
+A peculiar stone that makes certain species of Pokémon evolve. It has a thunderbolt pattern.
+A peculiar stone that makes certain species of Pokémon evolve. It has a thunderbolt pattern.
+A peculiar stone that makes certain species of Pokémon evolve. It has a leaf pattern.
+A peculiar stone that makes certain species of Pokémon evolve. It has a leaf pattern.
+A peculiar stone that makes certain species of Pokémon evolve. It has a snowflake pattern.
+A peculiar stone that makes certain species of Pokémon evolve. It has a snowflake pattern.
+A held item. In battles, all of the holder's base stats, that are lower than 100, get raised to 100.
+A held item. In battles, all of the holder's base stats, that are lower than 100, get raised to 100.
+
 [10]
+Barren Blood
+Barren Blood
+Eon Assist
+Eon Assist
+Mariachi
+Mariachi
+Probe Weakness
+Probe Weakness
+Sandbank Brute
+Sandbank Brute
+Sand Reconstruction
+Sand Reconstruction
+Steep Momentum
+Steep Momentum
+Typing Trojan
+Typing Trojan
+
 [11]
-[12]
+Forms a powerful school while it has a lot of HP.
+Forms a powerful school while it has a lot of HP.
+Boosts move damage by 50% while it has a non-volatile status condition. It suffers double effect from such status conditions.
+Boosts move damage by 50% while it has a non-volatile status condition. It suffers double effect from such status conditions.
+When this Pokémon is using a status move that targets allies, the ally receives the Eon Dew, replacing their existing item.
+When this Pokémon is using a status move that targets allies, the ally receives the Eon Dew, replacing their existing item.
+Below half health, it has a doubled crit chance and has +30% attack.
+Below half health, it has a doubled crit chance and has +30% attack.
+This Pokémon is the type of its first two moves. It can't use moves that aren't of its own types.
+This Pokémon is the type of its first two moves. It can't use moves that aren't of its own types.
+
 [14]
-Brickbat
-Brickbat
-Zinnia
-Zinnia
-Agentbla
-Agentbla
-Pria
-Pria
-IgnitedxSoul
-IgnitedxSoul
-Drawingbox
-Drawingbox
-Dada
-Dada
-Zufaix
-Zufaix
-Lichenprincess
-Lichenprincess
-Papper
-Papper
-Tiki
-Tiki
-Splitmoon
-Splitmoon
-Steeb
-Steeb
-D
-D
-Jaggedthorn
-Jaggedthorn
-Darlvon
-Darlvon
-Minty
-Minty
-LunaFlare
-LunaFlare
-Valrex
-Valrex
-Jbsundown
-Jbsundown
-Miss Zesty
-Miss Zesty
-Riptide
-Riptide
-Attea
-Attea
-Bella
-Bella
-Kirbae
-Kirbae
-Pechapanda
-Pechapanda
-Lilypad
-Lilypad
-Envy
-Envy
-ValourDyke
-ValourDyke
-Errata
-Errata
-Fanfan
-Fanfan
-Manycrows
-Manycrows
-Chus
-Chus
-Eseria
-Eseria
-Destiny
-Destiny
-Azeler
-Azeler
-Emmi
-Emmi
-Oddium
-Oddium
-X
-X
-Avram
-Avram
-Vidya
-Vidya
-BRADY
-BRADY
-CONNER
-CONNER
-BRADLEY
-BRADLEY
-CYBIL
-CYBIL
-RODETTE
-RODETTE
-PEGGY
-PEGGY
-KEITH
-KEITH
-GRAYSON
-GRAYSON
-GLENN
-GLENN
-LILIANA
-LILIANA
-ELISE
-ELISE
-ZOEY
-ZOEY
-MANUEL
-MANUEL
-RUSS
-RUSS
-DUSTIN
-DUSTIN
-TINA
-TINA
-GILLIAN
-GILLIAN
-ZOE
-ZOE
-CHEN
-CHEN
-AL
-AL
-MITCH
-MITCH
-ANNE
-ANNE
-ALIZE
-ALIZE
-LAUREN
-LAUREN
-KIPP
-KIPP
-JASON
-JASON
-JOHN
-JOHN
-ANN
-ANN
-EILEEN
-EILEEN
-CARLIE
-CARLIE
-GORDON
-GORDON
-AYDEN
-AYDEN
-MARCO
-MARCO
-CIERRA
-CIERRA
-MARCY
-MARCY
-KATHY
-KATHY
-PEYTON
-PEYTON
-JULIAN
-JULIAN
-QUINN
-QUINN
-HAYLEE
-HAYLEE
-AMANDA
-AMANDA
-STACY
-STACY
-RAFAEL
-RAFAEL
-OLIVER
-OLIVER
-PAYTON
-PAYTON
-PAMELA
-PAMELA
-ELIZA
-ELIZA
-MARISA
-MARISA
-LEWIS
-LEWIS
-YOSHI
-YOSHI
-DESTIN
-DESTIN
-KEON
-KEON
-STUART
-STUART
-NESTOR
-NESTOR
-DERRICK
-DERRICK
-BRYSON
-BRYSON
-CLAYTON
-CLAYTON
-TRENTON
-TRENTON
-JENSON
-JENSON
-WESLEY
-WESLEY
-ANTON
-ANTON
-LAWSON
-LAWSON
-SAMMY
-SAMMY
-ARNIE
-ARNIE
-ADRIAN
-ADRIAN
-TRISTAN
-TRISTAN
-JULIANA
-JULIANA
-RYLEE
-RYLEE
-CHELSEA
-CHELSEA
-DANELA
-DANELA
-LIZBETH
-LIZBETH
-AMELIA
-AMELIA
-JILLIAN
-JILLIAN
-ABBIE
-ABBIE
-BRIANA
-BRIANA
-ANTONIO
-ANTONIO
-JADEN
-JADEN
-DAKOTA
-DAKOTA
-BRAYDEN
-BRAYDEN
-CORSON
-CORSON
-TREVIN
-TREVIN
-PATRICK
-PATRICK
-KADEN
-KADEN
-MAXWELL
-MAXWELL
-DARYL
-DARYL
-KENNETH
-KENNETH
-RICH
-RICH
-CADEN
-CADEN
-MARLON
-MARLON
-NASH
-NASH
-ROBBY
-ROBBY
-REECE
-REECE
-KATHRYN
-KATHRYN
-ELLEN
-ELLEN
-RAMON
-RAMON
-ARTHUR
-ARTHUR
-ALONDRA
-ALONDRA
-ADRIANA
-ADRIANA
-MALIK
-MALIK
-JILL
-JILL
-ERIK
-ERIK
-YAZMIN
-YAZMIN
-JAMAL
-JAMAL
-LESLIE
-LESLIE
-DAVE
-DAVE
-CARLO
-CARLO
-EMILIA
-EMILIA
-DALIA
-DALIA
-HITOMI
-HITOMI
-RICARDO
-RICARDO
-SHIZUKA
-SHIZUKA
-JOANA
-JOANA
-KELLY
-KELLY
-RAYNA
-RAYNA
-EVAN
-EVAN
-JORDAN
-JORDAN
-JOEL
-JOEL
-KRISTEN
-KRISTEN
-SELPHY
-SELPHY
-CHLOE
-CHLOE
-NORTON
-NORTON
-LUKAS
-LUKAS
-ZACH
-ZACH
-KAITLYN
-KAITLYN
-BREANNA
-BREANNA
-KENDRA
-KENDRA
-MOLLY
-MOLLY
-JAZMIN
-JAZMIN
-KELSEY
-KELSEY
-JALEN
-JALEN
-GRIFFEN
-GRIFFEN
-XANDER
-XANDER
-MARVIN
-MARVIN
-BRENNAN
-BRENNAN
-BALEY
-BALEY
-ZACKARY
-ZACKARY
-GABRIEL
-GABRIEL
-EMILY
-EMILY
-JORDYN
-JORDYN
-SOFIA
-SOFIA
-BRADEN
-BRADEN
-KAYDEN
-KAYDEN
-COOPER
-COOPER
-JULIA
-JULIA
-AMARA
-AMARA
-LYNN
-LYNN
-JOVAN
-JOVAN
-DOMINIC
-DOMINIC
-NIKOLAS
-NIKOLAS
-VALERIA
-VALERIA
-DELANEY
-DELANEY
-MEGHAN
-MEGHAN
-ROBERTO
-ROBERTO
-DAMIAN
-DAMIAN
-BRODY
-BRODY
-GRAHAM
-GRAHAM
-TYLOR
-TYLOR
-JAREN
-JAREN
-CORDELL
-CORDELL
-JAZLYN
-JAZLYN
-ZACHERY
-ZACHERY
-JOHAN
-JOHAN
-SHEA
-SHEA
-KAILA
-KAILA
-ISIAH
-ISIAH
-GARRETT
-GARRETT
-HAYLIE
-HAYLIE
-MEGAN
-MEGAN
-ISSAC
-ISSAC
-QUINTON
-QUINTON
-SALMA
-SALMA
-ANSLEY
-ANSLEY
-HOLDEN
-HOLDEN
-LUCA
-LUCA
-JAMISON
-JAMISON
-GUNNAR
-GUNNAR
-CRAIG
-CRAIG
-PIERCE
-PIERCE
-REGINA
-REGINA
-ALISON
-ALISON
-HANK
-HANK
-EARL
-EARL
-RAMIRO
-RAMIRO
-HUNTER
-HUNTER
-AIDEN
-AIDEN
-XAVIER
-XAVIER
-CLINTON
-CLINTON
-JESSE
-JESSE
-EDUARDO
-EDUARDO
-HAL
-HAL
-GAGE
-GAGE
-ARNOLD
-ARNOLD
-JARRETT
-JARRETT
-GARETT
-GARETT
-EMANUEL
-EMANUEL
-GUSTAVO
-GUSTAVO
-KAMERON
-KAMERON
-ALFREDO
-ALFREDO
-RUBEN
-RUBEN
-LAMAR
-LAMAR
-JAXON
-JAXON
-LOGAN
-LOGAN
-EMILEE
-EMILEE
-JOSIE
-JOSIE
-ARMANDO
-ARMANDO
-SKYLER
-SKYLER
-RUTH
-RUTH
-MELODY
-MELODY
-PEDRO
-PEDRO
-ERICK
-ERICK
-ELAINE
-ELAINE
-JOYCE
-JOYCE
-TODD
-TODD
-GAVIN
-GAVIN
-MALORY
-MALORY
-ESTHER
-ESTHER
-OSCAR
-OSCAR
-WILSON
-WILSON
-CLARE
-CLARE
-TESS
-TESS
-LEON
-LEON
-ALONZO
-ALONZO
-VINCE
-VINCE
-BRYON
-BRYON
-AVA
-AVA
-MIRIAM
-MIRIAM
-CARRIE
-CARRIE
-TYLER
-TYLER
-CHAZ
-CHAZ
-NELSON
-NELSON
-SHANIA
-SHANIA
-STELLA
-STELLA
-DORINE
-DORINE
-MADDOX
-MADDOX
-DAVIN
-DAVIN
-TREVON
-TREVON
-MATEO
-MATEO
-BRET
-BRET
-RAUL
-RAUL
-KAY
-KAY
-ELENA
-ELENA
-ALANA
-ALANA
-ALEXAS
-ALEXAS
-WESTON
-WESTON
-JASPER
-JASPER
-NADIA
-NADIA
-MIRANDA
-MIRANDA
-EMMA
-EMMA
-ROLANDO
-ROLANDO
-STANLY
-STANLY
-DARIO
-DARIO
-KARLEE
-KARLEE
-JAYLIN
-JAYLIN
-INGRID
-INGRID
-DELILAH
-DELILAH
-CARLY
-CARLY
-LEXIE
-LEXIE
-MILLER
-MILLER
-MARV
-MARV
-LAYTON
-LAYTON
-BROOKS
-BROOKS
-GREGORY
-GREGORY
-REESE
-REESE
-MASON
-MASON
-TOBY
-TOBY
-DOROTHY
-DOROTHY
-PIPER
-PIPER
-FINN
-FINN
-SAMIR
-SAMIR
-FIONA
-FIONA
-GLORIA
-GLORIA
-NICO
-NICO
-JEREMY
-JEREMY
-CAITLIN
-CAITLIN
-REENA
-REENA
-AVERY
-AVERY
-LIAM
-LIAM
-THEO
-THEO
-BAILEY
-BAILEY
-HUGO
-HUGO
-BRYCE
-BRYCE
-GIDEON
-GIDEON
-TRISTON
-TRISTON
-CHARLES
-CHARLES
-RAYMOND
-RAYMOND
-DIRK
-DIRK
-HAROLD
-HAROLD
-OMAR
-OMAR
-PETER
-PETER
-DEV
-DEV
-COREY
-COREY
-ANDRE
-ANDRE
-FERRIS
-FERRIS
-ALIVIA
-ALIVIA
-PAIGE
-PAIGE
-ANYA
-ANYA
-DAWN
-DAWN
-ABBY
-ABBY
-GRETEL
-GRETEL
-[18]
-[19]
-[20]
+Sofiya
+Sofiya
+Joseph
+Joseph
+Velimir
+Velimir
+Luka
+Luka
+Petar
+Petar
+Jakov
+Jakov
+Spike and Freya
+Spike and Freya
+Lea
+Lea
+Andre
+Andre
+Karissa
+Karissa
+
 [21]
-[22]
-[23]
+457
+Karanfil Center
+Karanfil Center
+458
+Karanfil Leasing Office
+Karanfil Leasing Office
+
 [24]
-TM {1}
-TM {1}
-HM {1}
-HM {1}
-{1} +{2}
-{1} +{2}
-{1} TMs
-{1} TMs
-{1} HMs
-{1} HMs
-{1} ({2})
-{1} ({2})
-HP
-HP
-.\|.\|.\|.\|.\|
-.\|.\|.\|.\|.\|
-<u>???</u>
-<u>???</u>
-<<[>>{1}/{2}<<]>>
-<<[>>{1}/{2}<<]>>
-IDNo.<r>{1}<br>
-IDNo.<r>{1}<br>
-No. ???
-No. ???
-No. {1:03d}
-No. {1:03d}
-Lv. {1}
-Lv. {1}
-IDNo.{1}
-IDNo.{1}
-PP
-PP
-{1}/{2}
-{1}/{2}
->99
->99
-x{1}
-x{1}
-♂
-♂
-♀
-♀
-ID No.
-ID No.
-<c3=F8F8F8{2},686868>{1}
-<c3=F8F8F8{2},686868>{1}
-<c3=404040{2},B0B0B0>{1}
-<c3=404040{2},B0B0B0>{1}
-${1}
-${1}
-{1}h {2}m
-{1}h {2}m
-{1}m
-{1}m
-\wm#{tutorialMessage}\wtnp<<[>>#{tutorialMessageDuration}<<]>><<1>>
-\wm#{tutorialMessage}\wtnp<<[>>#{tutorialMessageDuration}<<]>><<1>>
-x{1:03d}
-x{1:03d}
-x{1: 3d}
-x{1: 3d}
-x{1: 2d}
-x{1: 2d}
-1
-1
-2
-2
-3
-3
-4
-4
-5
-5
-6
-6
-12
-12
-18
-18
-24
-24
-#{pokemon.name} Lv. #{pokemon.level.to_s}
-#{pokemon.name} Lv. #{pokemon.level.to_s}
-{1} (PP: ---)
-{1} (PP: ---)
-{1} (PP: {2}/{3})
-{1} (PP: {2}/{3})
-x{1}<r>{2}
-x{1}<r>{2}
-<ac>{1:02d}:{2:02d}
-<ac>{1:02d}:{2:02d}
-{1}K
-{1}K
-{1}M
-{1}M
-{1}B
-{1}B
-{1}T
-{1}T
-<ac><c3={1}>{2}</c3></ac>
-<ac><c3={1}>{2}</c3></ac>
-#{title}
-#{title}
-...
-...
-...{1}...
-...{1}...
-{1}{2} {3}
-{1}{2} {3}
-50/50
-50/50
-{1:d}'{2:02d}"
-{1:d}'{2:02d}"
-{1:4.1f} lbs.
-{1:4.1f} lbs.
-{1:.1f} m
-{1:.1f} m
-{1:.1f} kg
-{1:.1f} kg
-E
-E
-<b>{1}</b> {2}
-<b>{1}</b> {2}
-{1}: {2} ({3}\%)
-{1}: {2} ({3}\%)
-A-Z
-A-Z
-Z-A
-Z-A
-\ts[]<c3=4C0D0D,FFFFFF22><b><outln2><ac><fs={1}>\w[]\wu\l[12]{2}</fs></ac></outln2></b></c3>\wt[{3}]
-\ts[]<c3=4C0D0D,FFFFFF22><b><outln2><ac><fs={1}>\w[]\wu\l[12]{2}</fs></ac></outln2></b></c3>\wt[{3}]
-<imp>{1}</imp>
-<imp>{1}</imp>
-\ss#{msg}\<<1>>
-\ss#{msg}\<<1>>
-{1} #{aboveHalfHealth? ? 'deactivated' : 'activated'}!
-{1} #{aboveHalfHealth? ? 'deactivated' : 'activated'}!
-<u>{1} - {2} {3}:</u> 75%
-<u>{1} - {2} {3}:</u> 75%
-<u>{1} - {2} {3}:</u> 50%
-<u>{1} - {2} {3}:</u> 50%
-<u>{1} - {2} {3}:</u> 25%
-<u>{1} - {2} {3}:</u> 25%
-<u>{1} - {2} {3}:</u> 12.5%
-<u>{1} - {2} {3}:</u> 12.5%
-<u>100% HP:</u> 100 BP
-<u>100% HP:</u> 100 BP
-<u>50% HP:</u> 200 BP
-<u>50% HP:</u> 200 BP
-<u>30% HP:</u> 280 BP
-<u>30% HP:</u> 280 BP
-<u>20% HP:</u> 400 BP
-<u>20% HP:</u> 400 BP
-<u>15% HP:</u> 480 BP
-<u>15% HP:</u> 480 BP
-<u>10% HP:</u> 660 BP
-<u>10% HP:</u> 660 BP
-<u>7.5% HP:</u> 800 BP
-<u>7.5% HP:</u> 800 BP
-<u>50% HP:</u> 65 BP
-<u>50% HP:</u> 65 BP
-<u>75% HP:</u> 95 BP
-<u>75% HP:</u> 95 BP
-<u>100% HP:</u> 130 BP
-<u>100% HP:</u> 130 BP
-<u>125% HP:</u> 160 BP
-<u>125% HP:</u> 160 BP
-<u>150% HP:</u> 195 BP
-<u>150% HP:</u> 195 BP
-<u>100% HP:</u> 25 BP
-<u>100% HP:</u> 25 BP
-<u>50% HP:</u> 50 BP
-<u>50% HP:</u> 50 BP
-<u>30% HP:</u> 70 BP
-<u>30% HP:</u> 70 BP
-<u>20% HP:</u> 100 BP
-<u>20% HP:</u> 100 BP
-<u>15% HP:</u> 120 BP
-<u>15% HP:</u> 120 BP
-<u>10% HP:</u> 165 BP
-<u>10% HP:</u> 165 BP
-<u>7.5% HP:</u> 200 BP
-<u>7.5% HP:</u> 200 BP
-<u>{1} - {2} {3}:</u> 25 BP
-<u>{1} - {2} {3}:</u> 25 BP
-<u>{1} - {2} {3}:</u> 50 BP
-<u>{1} - {2} {3}:</u> 50 BP
-<u>{1} - {2} {3}:</u> 100 BP
-<u>{1} - {2} {3}:</u> 100 BP
-<u>{1} - {2} {3}:</u> 140 BP
-<u>{1} - {2} {3}:</u> 140 BP
-<u>>{1} {2}:</u> 160 BP
-<u>>{1} {2}:</u> 160 BP
-{1}<<1>>
-{1}<<1>>
-{1}
-{1}
-{1}: {2}
-{1}: {2}
-\cl\l[5]\op\wu\i[{1}]\or{2}\wt[30]
-\cl\l[5]\op\wu\i[{1}]\or{2}\wt[30]
-\i[{1}]{2}
-\i[{1}]{2}
-{1} x{2}
-{1} x{2}
-{1}-{2}
-{1}-{2}
-{1} - ${2}
-{1} - ${2}
--
--
-{1} {2} ({3}) x{4}
-{1} {2} ({3}) x{4}
-{1} {2} x{3}
-{1} {2} x{3}
-\wm\ss<i>{1}</i>
-\wm\ss<i>{1}</i>
-\wm{1}\me<<[>>Slots win<<]>>\wtnp<<[>>80<<]>><<1>>
-\wm{1}\me<<[>>Slots win<<]>>\wtnp<<[>>80<<]>><<1>>
-\cl\l[2]\op\wu<ac>{1}</ac>\wtnp[{2}]
-\cl\l[2]\op\wu<ac>{1}</ac>\wtnp[{2}]
-\wm\<ac>\c<<[>>2<<]>>{1}</c><<n>>{2}</ac>\wtnp<<[>>{3}<<]>>
-\wm\<ac>\c<<[>>2<<]>>{1}</c><<n>>{2}</ac>\wtnp<<[>>{3}<<]>>
-<u>{1}</u>
-<u>{1}</u>
-{1} {2} {3} {4}:{5}
-{1} {2} {3} {4}:{5}
-Lv. 70
-Lv. 70
-<ac>00:00
-<ac>00:00
-? ? ? ?
-? ? ? ?
-GF
-GF
-[27]
-[28]
-[29]
-[30]
-[31]
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}.
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}. 
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+Every PokéCenter and every Ranger Station will contain the 4 Team Customization NPCs.
+Every PokéCenter and every Ranger Station will contain the 4 Team Customization NPCs.
+Latias/Latios: Eon Assist
+Latias/Latios: Eon Assist
+Using an ally-targeting move like Helping Hand or Coaching or a team-buffing move like Symbiosis or Mind Link gives the ally Pokémon the Eon Dew item.
+Using an ally-targeting move like Helping Hand or Coaching or a team-buffing move like Symbiosis or Mind Link gives the ally Pokémon the Eon Dew item.
+Eon Assist: Eon Dew
+Eon Assist: Eon Dew
+This hold item raises all base stats (excluding HP) of the holder to 100, if that base stat is lower than 100. Higher base stats are unaffected.
+This hold item raises all base stats (excluding HP) of the holder to 100, if that base stat is lower than 100. Higher base stats are unaffected.
+TMs are commonplace in our modern world, but they can be unwieldy to use.
+TMs are commonplace in our modern world, but they can be unwieldy to use.
+Whether to auto-screenshot your Party Showcase after major victories.
+Whether to auto-screenshot your Party Showcase after major victories.
+Whether to play the EXP-EZ Dispenser feeding animation.
+Whether to play the EXP-EZ Dispenser feeding animation.
+Change Form
+Change Form
+by using {1}
+by using {1}
+by using {1} if it's male
+by using {1} if it's male
+by using {1} if it's female
+by using {1} if it's female
+when traded holding {1}
+when traded holding {1}
+at level {1} if you spend {2}
+at level {1} if you spend {2}
+an {1}
+an {1}
+a {1}
+a {1}
+{1}'s stat changes were reset!
+{1}'s stat changes were reset!
+{1} dances a healing rhythm!
+{1} dances a healing rhythm!
+{1} sharpens its instincts, doubling its critical hit chance!
+{1} sharpens its instincts, doubling its critical hit chance!
+{1} manifested Eon Dew!
+{1} manifested Eon Dew!
+{1}'s typing has been corrupted!
+{1}'s typing has been corrupted!
+{1} cannot use moves, that aren't of their own types!
+{1} cannot use moves, that aren't of their own types!
+{1} protects its weak points ! It cannot take super-effective damage for the next {2} hits!
+{1} protects its weak points ! It cannot take super-effective damage for the next {2} hits!
+{1}'s weaknesses are revealed again!
+{1}'s weaknesses are revealed again!
+A raging dustbowl engulfed {1}!
+A raging dustbowl engulfed {1}!
+The dustbowl around {1} dissipated!
+The dustbowl around {1} dissipated!
+The dustbowl around {1} subsided!
+The dustbowl around {1} subsided!
+{1} threw {2} coins into the Wishing Well!
+{1} threw {2} coins into the Wishing Well!
+{1} hurt itself in lunacy!
+{1} hurt itself in lunacy!
+{1} stirred the ground beneath it!
+{1} stirred the ground beneath it!
+But it failed, since {1} has already used Conversion!
+But it failed, since {1} has already used Conversion!
+Changes Type depending on the Weather:
+Changes Type depending on the Weather:
+<u>No Weather</u>: Normal
+<u>No Weather</u>: Normal
+<u>Sunshine / Harsh Sun</u>: Fire
+<u>Sunshine / Harsh Sun</u>: Fire
+<u>Rainstorm / Heavy Rain</u>: Water
+<u>Rainstorm / Heavy Rain</u>: Water
+<u>Hail / Ice Age</u>: Ice
+<u>Hail / Ice Age</u>: Ice
+<u>Sandstorm / Star Storm</u>: Rock
+<u>Sandstorm / Star Storm</u>: Rock
+<u>Eclipse / Ring Eclipse</u>: Psychic
+<u>Eclipse / Ring Eclipse</u>: Psychic
+<u>Moonglow / Blood Moon</u>: Fairy
+<u>Moonglow / Blood Moon</u>: Fairy
+<u>Strong Winds</u>: Flying
+<u>Strong Winds</u>: Flying
+Does more damage the heavier the target is. Range {1}-{2}
+Does more damage the heavier the target is. Range {1}-{2}
+But it failed, since there is no Sandstorm!
+But it failed, since there is no Sandstorm!
+{1} gormandized {2}'s {3}!
+{1} gormandized {2}'s {3}!
+But it failed, since {1} can't have its stats modified!
+But it failed, since {1} can't have its stats modified!
+A locked gate. It has a slot for a keycard.
+A locked gate. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+A locked door. It has a slot for a keycard.
+cold and wet fog with reduced visibility
+cold and wet fog with reduced visibility
+A battle with that name already exists.
+A battle with that name already exists.
 [32]
-[33]
-[34]
-[1313]
+Probe Weakness
+Probe Weakness
+Drowsiness Pierces
+Drowsiness Pierces
+Inured Hits
+Inured Hits
+Steep Momentum
+Steep Momentum
+Conversion Used
+Conversion Used
+Dustbowl
+Dustbowl

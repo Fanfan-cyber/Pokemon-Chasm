@@ -119,7 +119,7 @@ def battleGuideAquiringPokemonHash
             "Every time a Pokémon breaks out of a ball, it'll be slightly easier to catch for the rest of the battle. You can check what your current catch chance is in the Poké Ball menu."
         ),
         _INTL("Finding Wild Pokémon") => _INTL(
-            "Use the DexNav to get information on which Pokémon are available where you are. You can also use it to find more Pokémon of a species that you've already caught one of."
+            "Use the DexNav to get information on which Pokémon are available where you are."
         ),
         _INTL("Trades") => _INTL("Throughout the world there will be people offering trades for Pokémon. Usually they want a different Pokémon, but sometimes they want money."),
     }
