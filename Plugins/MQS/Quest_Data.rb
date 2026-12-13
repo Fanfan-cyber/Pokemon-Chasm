@@ -221,6 +221,18 @@ module QuestModule
     :QuestDescription2 => _INTL("A questionable student at Novo College has turned your strange fossil into something out of a video game. If you find a different fossil for him, what's the worst that could happen?"),
   }
 
+  QUEST_INVESTMENT_HOUSE = {
+    :Name => _INTL("Home Sweet Home"),
+    :QuestGiver => _INTL("Real Estate Agent"),
+    :Stage1 => _INTL("Buy the investment house."),
+    :Stage2 => _INTL("Purchase basic renovations."),
+    :Stage3 => _INTL("Purchase house furniture."),
+    :Location1 => _INTL("Prizca East"),
+    :Location2 => _INTL("Prizca East, The Tunes"),
+    :Location3 => _INTL("Prizca East, The Tunes"),
+    :QuestDescription => _INTL("A man in Prizca East is desperate to sell a vacant house: prime location, but bad condition. Do you have enough money to invest in this fixer-upper?"),
+  }
+
 
   # Gym Leader Avatars
 

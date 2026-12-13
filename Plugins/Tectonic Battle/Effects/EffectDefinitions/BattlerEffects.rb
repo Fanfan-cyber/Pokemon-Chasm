@@ -481,7 +481,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Electrify,
     :real_name => "Electrify",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1}'s moves have been electrified!", battler.pbThis))
     end,
@@ -541,13 +541,13 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Endure,
     :real_name => "Endure",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :FightForever,
     :real_name => "Fight Forever",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 # Stores a move code
@@ -573,7 +573,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Flinch,
     :real_name => "Flinch",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -612,7 +612,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :FocusPunch,
     :real_name => "Focus Punch",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbCommonAnimation("FocusPunch", battler)
         battle.pbDisplay(_INTL("{1} is tightening its focus!", battler.pbThis))
@@ -620,10 +620,20 @@ GameData::BattleEffect.register_effect(:Battler, {
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
+    :id => :FaultStress,
+    :real_name => "Fault Stress",
+    :resets_eor => true,
+    :apply_proc => proc do |battle, battler, _value|
+        battle.pbAnimation(:WORKUP, battler, nil)
+        battle.pbDisplay(_INTL("{1} is building up stress!", battler.pbThis))
+    end,
+})
+
+GameData::BattleEffect.register_effect(:Battler, {
     :id => :FollowMe,
     :real_name => "Follow Me",
     :type => :Integer,
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1} became the center of attention!", battler.pbThis))
     end,
@@ -713,19 +723,19 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :HelpingHand,
     :real_name => "Helping Hand",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :LuckyCheer,
     :real_name => "Lucky Cheer",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Spotting,
     :real_name => "Spotting",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -940,13 +950,13 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :MagicBounce,
     :real_name => "Magic Bounce",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :MagicCoat,
     :real_name => "Magic Coat",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1} was shrouded with Magic Coat!", battler.pbThis))
     end,
@@ -1235,7 +1245,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Powder,
     :real_name => "Powder",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1} is covered in powder!", battler.pbThis))
     end,
@@ -1296,20 +1306,20 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :AgilityHerb,
     :real_name => "Agility Herb",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Prankster,
     :real_name => "Prankster",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :PriorityAbility,
     :real_name => "Priority Ability",
     :type => :Ability,
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
 })
 
@@ -1317,14 +1327,14 @@ GameData::BattleEffect.register_effect(:Battler, {
     :id => :PriorityItem,
     :real_name => "Priority Item",
     :type => :Item,
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Pursuit,
     :real_name => "Pursuit",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -1341,7 +1351,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Roost,
     :real_name => "Roosting",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |_battle, battler, _value|
         battler.refreshDataBox
     end,
@@ -1409,7 +1419,7 @@ GameData::BattleEffect.register_effect(:Battler, {
     :id => :Snatch,
     :real_name => "Snatch",
     :type => :Integer,
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1} waits for a move to steal!", battler.pbThis))
     end,
@@ -1419,7 +1429,7 @@ GameData::BattleEffect.register_effect(:Battler, {
     :id => :Spotlight,
     :real_name => "Spotlight",
     :type => :Integer,
-    :resets_eor	=> true,
+    :resets_eor => true,
     :apply_proc => proc do |battle, battler, _value|
         battle.pbDisplay(_INTL("{1} became the center of attention!", battler.pbThis))
     end,
@@ -1798,14 +1808,14 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :StatsRaised,
     :real_name => "Stats Raised",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :StatsDropped,
     :real_name => "Stats Dropped",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
 })
 
@@ -1892,7 +1902,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :ChoseStatus,
     :real_name => "Chose Status",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
     :apply_proc => proc do |_battle, battler, _value|
         echoln(_INTL("{1} is considered to have chosen a status move this turn.", battler.pbThis))
@@ -1902,7 +1912,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :ChoseAttack,
     :real_name => "Chose Attack",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
     :apply_proc => proc do |_battle, battler, _value|
         echoln(_INTL("{1} is considered to have chosen an attacking move this turn.", battler.pbThis))
@@ -1912,7 +1922,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :AvatarTransformedTypeThisTurn,
     :real_name => "Transformed Type",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :info_displayed => false,
     :apply_proc => proc do |_battle, battler, _value|
         echoln(_INTL("{1} is considered to have transformed its type this turn.", battler.pbThis))
@@ -1922,7 +1932,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Assist,
     :real_name => "Assisting",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -2070,37 +2080,37 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :StunningCurl,
     :real_name => "Stunning Curl",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :VenomGuard,
     :real_name => "Venom Guard",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :RootShelter,
     :real_name => "Root Shelter",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Floodgate,
     :real_name => "Floodgate",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :RedHotRetreat,
     :real_name => "Red-Hot Retreat",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :IceNineWall,
     :real_name => "Ice-Nine Wall",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -2212,7 +2222,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :ShimmeringHeat,
     :real_name => "Shimmering Heat",
-    :resets_eor	=> true,
+    :resets_eor => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
@@ -2312,14 +2322,14 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Protect,
     :real_name => "Protect",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_effect => true,
 })
 
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :KingsShield,
     :real_name => "King's Shield",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, move, _battle|
             user.tryLowerStat(:ATTACK, target, increment: 2) if move.physicalMove?
@@ -2333,7 +2343,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :ShiningShell,
     :real_name => "Shining Shell",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, move, _battle|
             user.tryLowerStat(:SPECIAL_ATTACK, target, increment: 2) if move.specialMove?
@@ -2347,7 +2357,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Obstruct,
     :real_name => "Obstruct",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, move, _battle|
             user.tryLowerStat(:DEFENSE, target, increment: 4) if move.physicalMove?
@@ -2361,7 +2371,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :ReverbWard,
     :real_name => "Reverb Ward",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, move, _battle|
             user.tryLowerStat(:SPECIAL_DEFENSE, target, increment: 4) if move.specialMove?
@@ -2375,7 +2385,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :BanefulBunker,
     :real_name => "Baneful Bunker",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, move, _battle|
             user.applyPoison(target) if move.physicalMove? && user.canPoison?(target, false)
@@ -2386,7 +2396,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :SpikyShield,
     :real_name => "Spiky Shield",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, _target, move, battle|
             if move.physicalMove?
@@ -2400,7 +2410,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :MirrorShield,
     :real_name => "Mirror Shield",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, _target, move, battle|
             if move.specialMove?
@@ -2414,7 +2424,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :CranialGuard,
     :real_name => "Cranial Guard",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_info => {
         :hit_proc => proc do |user, target, _move, battle|
             battle.forceUseMove(target, :GRANITEHEAD, user.index)
@@ -2428,7 +2438,7 @@ GameData::BattleEffect.register_effect(:Battler, {
 GameData::BattleEffect.register_effect(:Battler, {
     :id => :Heliopause,
     :real_name => "Heliopause",
-    :resets_eor	=> true,
+    :resets_eor => true,
     :protection_effect => true,
 })
 
