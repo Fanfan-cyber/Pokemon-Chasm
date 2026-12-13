@@ -12,6 +12,7 @@ PokeBattle_Battle::BattleStartApplyCurse.add(:CURSE_SELF_DEBUFFING,
 PokeBattle_Battle::MoveUsedCurseEffect.add(:CURSE_SELF_DEBUFFING,
     proc { |_curse_policy, user, _target, move|
         next if user.opposes?
+        next if user.fainted?
         next unless move.damagingMove?
 
         relevant_stat = move.specialMove? ? :SPECIAL_ATTACK : :ATTACK
