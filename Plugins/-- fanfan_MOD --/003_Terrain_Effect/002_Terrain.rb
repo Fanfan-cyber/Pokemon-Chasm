@@ -1,54 +1,54 @@
-class PokeBattle_Battle::Field
-  attr_reader :battle, :id, :name, :duration, :effects, :field_announcement
+class PokeBattle_Battle::Terrain
+  attr_reader :battle, :id, :name, :duration, :effects, :terrain_announcement
   attr_reader :multipliers, :strengthened_message, :weakened_message
   attr_reader :modify_nature_power, :modify_secret_power_effect, :tailwind_duration, :inverse_battle
-  attr_reader :creatable_field, :always_online
+  attr_reader :creatable_terrain, :always_online
 
-  DEFAULT_FIELD_DURATION  = 5
-  FIELD_DURATION_EXPANDED = 3
-  INFINITE_FIELD_DURATION = -1
+  DEFAULT_TERRAIN_DURATION  = 5
+  TERRAIN_DURATION_EXPANDED = 3
+  INFINITE_TERRAIN_DURATION = -1
 
-  ACTIVATE_VARIETY_FIELD_SETTING   = false
-  OPPOSING_ADVANTAGEOUS_TYPE_FIELD = true
+  ACTIVATE_VARIETY_TERRAIN_SETTING   = false
+  OPPOSING_ADVANTAGEOUS_TYPE_TERRAIN = true
 
-  ANNOUNCE_FIELD_EXISTED           = true
-  ANNOUNCE_FIELD_DURATION          = true
-  ANNOUNCE_FIELD_DURATION_INFINITE = true
-  ANNOUNCE_FIELD_DURATION_EXPAND   = true
+  ANNOUNCE_TERRAIN_EXISTED           = true
+  ANNOUNCE_TERRAIN_DURATION          = true
+  ANNOUNCE_TERRAIN_DURATION_INFINITE = true
+  ANNOUNCE_TERRAIN_DURATION_EXPAND   = true
 
-  PARADOX_KEYS = %i[begin_battle set_field_battle set_field_battler set_field_battler_universal
+  PARADOX_KEYS = %i[begin_battle set_terrain_battle set_terrain_battler set_terrain_battler_universal
                    modify_nature_power modify_secret_power_effect tailwind_duration inverse_battle
-                   end_field_battle end_field_battler].freeze
+                   end_terrain_battle end_terrain_battler].freeze
 
-  @@field_data = {}
-  def self.register(field_id, data)
-    define_method("is_#{field_id}?") { @id == field_id } # define is_xxx? Field instance method
+  @@terrain_data = {}
+  def self.register(terrain_id, data)
+    define_method("is_#{terrain_id}?") { @id == terrain_id } # define is_xxx? Terrain instance method
 
     PokeBattle_Battle.class_eval do # define is_xxx? Battle instance method
-      define_method("is_#{field_id}?") do
-        @current_field.public_send("is_#{field_id}?")
+      define_method("is_#{terrain_id}?") do
+        @current_terrain.public_send("is_#{terrain_id}?")
       end
     end
 
-    @@field_data[field_id] = data unless data[:special] # don't register special field
+    @@terrain_data[terrain_id] = data unless data[:special] # don't register special terrain
   end
 
-  def self.field_data
-    @@field_data
+  def self.terrain_data
+    @@terrain_data
   end
 
-  def self.print_field_effect_manual
-    field_count = 0
-    File.open("field_effect_manual.txt", "wb") do |file|
-      @@field_data.each_value do |data|
+  def self.print_terrain_effect_manual
+    terrain_count = 0
+    File.open("terrain_effect_manual.txt", "wb") do |file|
+      @@terrain_data.each_value do |data|
         next unless data[:description] && !data[:description].empty?
-        field_count += 1
-        file.write("### Field #{field_count.to_digits}\r\n")
+        terrain_count += 1
+        file.write("### Terrain #{terrain_count.to_digits}\r\n")
         file.write(data[:description])
         file.write("\r\n\r\n")
         data.delete(:description)
       end
-      file.write("Total: #{field_count}")
+      file.write("Total: #{terrain_count}")
     end
   end
 
@@ -56,11 +56,11 @@ class PokeBattle_Battle::Field
     @battle                    = battle
     @duration                  = duration
     @effects                   = {}
-    @field_announcement        = {}
+    @terrain_announcement      = {}
     @multipliers               = {}
-    @base_strengthened_message = _INTL("The field strengthened the attack")
-    @base_weakened_message     = _INTL("The field weakened the attack")
-    @creatable_field           = []
+    @base_strengthened_message = _INTL("The terrain strengthened the attack")
+    @base_weakened_message     = _INTL("The terrain weakened the attack")
+    @creatable_terrain         = []
     @always_online             = []
 
     @effects[:modify_damage] = proc { |user, target, numTargets, move, type, power, mults, aiCheck|
@@ -101,7 +101,7 @@ class PokeBattle_Battle::Field
       @weakened_message_displayed = false
     }
 
-    @effects[:end_field_battler_universal] = proc { |battler| battler.pbItemHPHealCheck }
+    @effects[:end_terrain_battler_universal] = proc { |battler| battler.pbItemHPHealCheck }
 
     @effects[:modify_nature_power]        = proc { |_move                 | next @modify_nature_power }
     @effects[:modify_secret_power_effect] = proc { |_user, _targets, _move| next @modify_secret_power_effect }
@@ -119,50 +119,50 @@ class PokeBattle_Battle::Field
     echoln("Undefined instance method #{method_name} is called with args: #{args.inspect}")
   end
 
-  def apply_field_effect(key, *args)
+  def apply_terrain_effect(key, *args)
     return if is_base?
-    #echoln("[Field effect apply] #{@name}'s key #{key.upcase} applied!")
+    #echoln("[Terrain effect apply] #{@name}'s key #{key.upcase} applied!")
     @effects[key]&.call(*args)
   end
 
   def add_duration(amount = 1)
     return if infinite?
     @duration += amount
-    #echoln("[Field duration change] #{@name}'s duration is now #{@duration}!")
+    #echoln("[Terrain duration change] #{@name}'s duration is now #{@duration}!")
   end
 
   def reduce_duration(amount = 1)
     return if infinite?
     @duration -= amount
-    #echoln("[Field duration change] #{@name}'s duration is now #{@duration}!")
+    #echoln("[Terrain duration change] #{@name}'s duration is now #{@duration}!")
   end
 
-  def set_duration(amount = PokeBattle_Battle::Field::DEFAULT_FIELD_DURATION)
+  def set_duration(amount = PokeBattle_Battle::Terrain::DEFAULT_TERRAIN_DURATION)
     @duration = amount
-    #echoln("[Field duration change] #{@name}'s duration is now #{@duration}!")
+    #echoln("[Terrain duration change] #{@name}'s duration is now #{@duration}!")
   end
 
-  def ==(another_field)
-    @id == another_field.id
+  def ==(another_terrain)
+    @id == another_terrain.id
   end
 
   def top?
-    self == @battle.top_field
+    self == @battle.top_terrain
   end
 
   def default_duration? # unsued
-    @duration == PokeBattle_Battle::Field::DEFAULT_FIELD_DURATION
+    @duration == PokeBattle_Battle::Terrain::DEFAULT_TERRAIN_DURATION
   end
 
   def infinite?
-    @duration == PokeBattle_Battle::Field::INFINITE_FIELD_DURATION
+    @duration == PokeBattle_Battle::Terrain::INFINITE_TERRAIN_DURATION
   end
 
   def end?
     @duration == 0
   end
 
-  def is_field?(field_id)
-    @id == field_id
+  def is_terrain?(terrain_id)
+    @id == terrain_id
   end
 end

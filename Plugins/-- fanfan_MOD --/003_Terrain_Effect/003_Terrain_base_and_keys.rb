@@ -1,12 +1,12 @@
-class PokeBattle_Battle::Field_base < PokeBattle_Battle::Field
-  def initialize(battle, duration = PokeBattle_Battle::Field::INFINITE_FIELD_DURATION)
+class PokeBattle_Battle::Terrain_base < PokeBattle_Battle::Terrain
+  def initialize(battle, duration = PokeBattle_Battle::Terrain::INFINITE_TERRAIN_DURATION)
     super
     @id   = :base
     @name = _INTL("Base")
   end
 end
 
-PokeBattle_Battle::Field.register(:base, {
+PokeBattle_Battle::Terrain.register(:base, {
   :special      => true,
   :trainer_name => [],
   :map_id       => [],
@@ -21,13 +21,13 @@ PokeBattle_Battle::Field.register(:base, {
     :block_gem
     :block_heal
     :block_leftovers
-    :end_field_battle
-    :end_field_battler
-    :end_field_battler_universal
+    :end_terrain_battle
+    :end_terrain_battler
+    :end_terrain_battler_universal
     :end_of_move
     :end_of_move_universal
-    :EOR_field_battle
-    :EOR_field_battler
+    :EOR_terrain_battle
+    :EOR_terrain_battler
     :modify_accuracy
     :modify_damage
     :modify_move_base_type
@@ -37,9 +37,9 @@ PokeBattle_Battle::Field.register(:base, {
     :modify_speed
     :modify_speed_2
     :no_charging
-    :set_field_battle
-    :set_field_battler
-    :set_field_battler_universal
+    :set_terrain_battle
+    :set_terrain_battler
+    :set_terrain_battler_universal
     :spread_move_target
     :status_immunity
     :switch_in
