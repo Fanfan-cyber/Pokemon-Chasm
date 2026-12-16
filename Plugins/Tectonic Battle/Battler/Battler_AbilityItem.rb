@@ -331,7 +331,7 @@ class PokeBattle_Battler
     # Held item consuming/removing
     #=============================================================================
     def canConsumeBerry?
-        ret = @battle.apply_field_effect(:block_berry, self)
+        ret = @battle.apply_terrain_effect(:block_berry, self)
         return false if ret
 
         return false if @battle.pbCheckOpposingAbility(%i[UNNERVE ASONEICE ASONEGHOST], @index)
@@ -339,7 +339,7 @@ class PokeBattle_Battler
     end
 
     def canLeftovers?
-        ret = @battle.apply_field_effect(:block_leftovers, self)
+        ret = @battle.apply_terrain_effect(:block_leftovers, self)
         return false if ret
 
         return false if @battle.pbCheckOpposingAbility(%i[UNNERVE ASONEICE ASONEGHOST], @index)
@@ -347,7 +347,7 @@ class PokeBattle_Battler
     end
 
     def canConsumeGem?
-        ret = @battle.apply_field_effect(:block_gem, self)
+        ret = @battle.apply_terrain_effect(:block_gem, self)
         return false if ret
 
         return true

@@ -187,7 +187,7 @@ class PokeBattle_Battle
         end
         BattleHandlers.loadDataDependentHandlers
 
-        initialize_field
+        initialize_terrain
 
         # System for learning the player's abilities
         ai_update_abilities

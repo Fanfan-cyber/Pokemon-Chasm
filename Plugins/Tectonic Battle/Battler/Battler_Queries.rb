@@ -478,7 +478,7 @@ class PokeBattle_Battler
         return false if effectActive?(:HealBlock)
         return false if pbOwnSide.effectActive?(:Dustbowl)
 
-        ret = @battle.apply_field_effect(:block_heal, self, overheal)
+        ret = @battle.apply_terrain_effect(:block_heal, self, overheal)
         return false if ret
 
         return true

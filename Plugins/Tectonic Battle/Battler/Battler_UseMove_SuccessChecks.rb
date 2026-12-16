@@ -456,7 +456,7 @@ target.pbThis(true)))
         end
 
         priority = @battle.choices[user.index][4] || move.priority
-        ret = @battle.apply_field_effect(:block_move, move, user, target, typeMod, show_message, priority, aiCheck)
+        ret = @battle.apply_terrain_effect(:block_move, move, user, target, typeMod, show_message, priority, aiCheck)
         return false if ret
 
         # Move-specific failures

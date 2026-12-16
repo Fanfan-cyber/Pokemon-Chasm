@@ -105,7 +105,7 @@ class PokeBattle_Move
       # Effects that make things spread
       if damagingMove? && targetData.can_target_one_foe?
         allNearFoesData = GameData::Target.get(:AllNearFoes)
-        return allNearFoesData if @battle.apply_field_effect(:spread_move_target, user, self, @calcTypes, targetData)
+        return allNearFoesData if @battle.apply_terrain_effect(:spread_move_target, user, self, @calcTypes, targetData)
         return allNearFoesData if user.effectActive?(:FlareWitch)
           moveMadeSpread = false
           user.eachActiveAbility do |abilityID|

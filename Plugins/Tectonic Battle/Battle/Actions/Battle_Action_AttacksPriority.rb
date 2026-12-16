@@ -264,7 +264,7 @@ class PokeBattle_Battle
     def getMovePriority(move, user, targets, aiCheck = false)
         priority = move.priority
 
-        ret = apply_field_effect(:modify_priority, move, user, targets, priority, aiCheck)
+        ret = apply_terrain_effect(:modify_priority, move, user, targets, priority, aiCheck)
         priority = ret if ret
 
         # Final turn of Winter Hunts

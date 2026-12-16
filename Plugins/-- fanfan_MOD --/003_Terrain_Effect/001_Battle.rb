@@ -1,41 +1,39 @@
-def set_terrain(new_terrain = nil, duration = PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION) # used for event
-  $terrain = [new_terrain, duration]
-end
-
-def default_terrain
-  $terrain
-end
-
-def clear_default_terrain
-  $terrain = nil
-end
-
-def all_terrains_data
-  PokeBattle_Battle::Terrain.terrain_data
-end
-
-def all_terrains
-  PokeBattle_Battle::Terrain.terrain_data.keys
-end
-
 class PokeBattle_Battle
-  attr_reader :stacked_terrains # all terrain layers
-  attr_reader :current_terrain  # the topmost terrain
+  attr_reader :stacked_terrains # array，场地层
+  attr_reader :current_terrain  # object，当前场地
 
+  # 初始化场地，在battle的initialize里调用
   def initialize_terrain
     @stacked_terrains = []
-    create_base_terrain
+    @current_terrain = nil
   end
 
-  def create_base_terrain
-    create_new_terrain(:base, PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION)
-  end
-
+  # 初始化默认场地，在pbStartBattleCore里调用，在Weather announcement之后
   def initialize_default_terrain
-    set_default_terrain
-    apply_terrain_effect(:begin_battle)
+    # 开启默认场地的逻辑
+    #set_default_terrain
+    #apply_terrain_effect(:begin_battle)
   end
 
+  # 开启场地
+  def terrain_set(terrain_id)
+    
+  end
+  
+  # 结束场地
+  def terrain_break
+    
+  end
+
+  # 转换场地
+  def terrain_transfer(terrain_id)
+    
+  end
+end
+
+
+
+class PokeBattle_Battle
   def set_test_terrain(test_terrain = :misty, duration = 10)
     create_new_terrain(test_terrain, duration)
   end
@@ -471,4 +469,24 @@ class PokeBattle_Scene
       @sprites["base_1"].setBitmap(enemybase) if FileTest.exist?(enemybase)
     end
   end
+end
+
+def set_terrain(new_terrain = nil, duration = PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION) # used for event
+  $terrain = [new_terrain, duration]
+end
+
+def default_terrain
+  $terrain
+end
+
+def clear_default_terrain
+  $terrain = nil
+end
+
+def all_terrains_data
+  PokeBattle_Battle::Terrain.terrain_data
+end
+
+def all_terrains
+  PokeBattle_Battle::Terrain.terrain_data.keys
 end

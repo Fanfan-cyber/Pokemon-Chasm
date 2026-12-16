@@ -156,8 +156,8 @@ user.pbThis(true)))
         # Ink Spray) can apply a fresh Blindness that should persist to the next turn.
         userWasBlindBeforeEffects = user.effectActive?(:Blindness)
 
-        @battle.apply_field_effect(:end_of_move_universal, user, targets, move, numHits)
-        @battle.apply_field_effect(:end_of_move, user, targets, move, numHits)
+        @battle.apply_terrain_effect(:end_of_move_universal, user, targets, move, numHits)
+        @battle.apply_terrain_effect(:end_of_move, user, targets, move, numHits)
 
         # Destiny Bond
         # NOTE: Although Destiny Bond is similar to Grudge, they don't apply at

@@ -559,7 +559,7 @@ class PokeBattle_Move
     end
       
     def pbCalcDamageMultipliers(user, target, numTargets, types, baseDmg, multipliers, aiCheck = false, aiContext = nil)
-        #@battle.apply_field_effect(:modify_damage, user, target, numTargets, self, types, baseDmg, multipliers, aiCheck)
+        #@battle.apply_terrain_effect(:modify_damage, user, target, numTargets, self, types, baseDmg, multipliers, aiCheck)
 
         pbCalcAbilityDamageMultipliers(user, target, types, baseDmg, multipliers, aiCheck)
         pbCalcWeatherDamageMultipliers(user, target, types, multipliers, aiCheck)

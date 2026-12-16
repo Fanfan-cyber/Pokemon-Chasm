@@ -489,7 +489,7 @@ class PokeBattle_Battle
     end
 
     def should_inverse?
-        return true if apply_field_effect(:inverse_battle)
+        return true if apply_terrain_effect(:inverse_battle)
         return false
     end
 
@@ -512,7 +512,7 @@ class PokeBattle_Battle
 
         battled_battlers = tracker_get(:battled_battlers)
         battled_battlers.push(battler.unique_id) unless battled_battlers.include?(battler.unique_id)
-        apply_field_effect(:switch_in, battler)
+        apply_terrain_effect(:switch_in, battler)
         battler.battle_tracker_set(:chrono_revert, battler.pokemon.clone_pkmn(false, true))
         apply_young_again(battler)
 

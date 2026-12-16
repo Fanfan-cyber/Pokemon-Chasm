@@ -439,7 +439,7 @@ class PokeBattle_Battle
         when :IceAge      then pbDisplay(_INTL("An ice age is here."))
         end
 
-        initialize_default_field
+        initialize_default_terrain
 
         # Change avatars for auto-testing
         if @autoTesting

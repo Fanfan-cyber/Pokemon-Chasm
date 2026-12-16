@@ -126,7 +126,7 @@ class PokeBattle_Battler
         selfInflicted = user && user.index == @index
         statusDoublingCurse = pbOwnedByPlayer? && @battle.curseActive?(:CURSE_STATUS_DOUBLED)
 
-        #ret = @battle.apply_field_effect(:status_immunity, self, newStatus, false, user, showMessages, selfInflicted, move, ignoreStatus)
+        #ret = @battle.apply_terrain_effect(:status_immunity, self, newStatus, false, user, showMessages, selfInflicted, move, ignoreStatus)
         #return false if ret
 
         # Already have that status problem
@@ -257,7 +257,7 @@ immuneTypeRealName))
     def pbCanSynchronizeStatus?(newStatus, applicator)
         return false if fainted?
 
-        #ret = @battle.apply_field_effect(:status_immunity, self, newStatus, false, applicator)
+        #ret = @battle.apply_terrain_effect(:status_immunity, self, newStatus, false, applicator)
         #return false if ret
 
         # Trying to replace a status problem with another one
@@ -491,7 +491,7 @@ immuneTypeRealName))
     end
 
     def canSleepYawn?(pierce: false)
-        #ret = @battle.apply_field_effect(:status_immunity, self, nil, true)
+        #ret = @battle.apply_terrain_effect(:status_immunity, self, nil, true)
         #return false if ret
 
         return false unless hasSpotsForStatus

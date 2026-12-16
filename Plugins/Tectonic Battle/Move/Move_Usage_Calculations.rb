@@ -7,7 +7,7 @@ class PokeBattle_Move
     def pbBaseType(user)
         ret = @type
 
-        ret_type = @battle.apply_field_effect(:modify_move_base_type, user, ret, self)
+        ret_type = @battle.apply_terrain_effect(:modify_move_base_type, user, ret, self)
         ret = ret_type if ret_type
 
         if ret
@@ -68,7 +68,7 @@ class PokeBattle_Move
         new_ret = @battle&.apply_inverse(ret)
         ret = new_ret if new_ret
 
-        ret_type = @battle&.apply_field_effect(:add_move_second_type, self, ret, moveType, defType, user, target)
+        ret_type = @battle&.apply_terrain_effect(:add_move_second_type, self, ret, moveType, defType, user, target)
         if ret_type && GameData::Type.exists?(ret_type)
             ret *= @battle.apply_inverse(Effectiveness.calculate_one(ret_type, defType))
         end
@@ -95,7 +95,7 @@ class PokeBattle_Move
         new_ret = @battle&.apply_inverse(ret)
         ret = new_ret if new_ret
 
-        ret_type = @battle&.apply_field_effect(:add_move_second_type, self, ret, moveType, defType, user, target)
+        ret_type = @battle&.apply_terrain_effect(:add_move_second_type, self, ret, moveType, defType, user, target)
         if ret_type && GameData::Type.exists?(ret_type)
             ret *= @battle.apply_inverse(Effectiveness.calculate_one(ret_type, defType))
         end
@@ -206,7 +206,7 @@ class PokeBattle_Move
     def pbCalcAccuracyModifiers(user, target, modifiers, aiCheck = false, aiTypes = nil, aiContext = nil)
         types = aiCheck ? aiTypes : @calcTypes
 
-        #@battle.apply_field_effect(:modify_accuracy, user, target, self, modifiers, types, aiCheck)
+        #@battle.apply_terrain_effect(:modify_accuracy, user, target, self, modifiers, types, aiCheck)
 
         # Ability effects that alter accuracy calculation
         user.eachAbilityShouldApply(aiCheck) do |ability|
