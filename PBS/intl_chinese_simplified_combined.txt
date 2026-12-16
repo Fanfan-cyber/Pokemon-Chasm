@@ -7703,9 +7703,9 @@ Can I help?
 ...What?
 ...什么？
 Hold up.
-等一下
+等一下。
 Let's go.
-好的
+好的。
 [Map118]
 [Map119]
 The storage PC in the Pokemon Center here is busted, so we set up an impromptu one here.
@@ -24273,7 +24273,7 @@ Yo! Great to see you again! Man, it feels like it’s been forever.
 Gonna be honest: it’s really damn hard sitting here. Just, like, it was supposed to be me, y’know?
 说实话，我感觉坐在这里很难受，就好像...大概...本该属于我？
 But don’t get me wrong: you earned this. You gave 110 percent.
-不要误会，这是你应得的，毕竟你付出了百分之110的努力。
+不要误会，这是你应得的，毕竟你付出了百分之一百一十的努力。
 Maybe more like 150, honestly. Glad I got to see it.
 还是说百分之150？老实说，我很高兴看到这个。
 Hey. Didn’t expect to see me, right?
@@ -38610,7 +38610,7 @@ The user dances with the speed of lightning, raising its Sp. Atk by two steps an
 The user slams down into the target with electricity. This has a 10% chance to numb.
 使用者用电流猛击目标。有10%的概率使目标陷入麻痹。
 The user lays a hazard around the foe. It deals Electric-typed 1/12th HP damage, or double that in rainstorm.
-使用者在敌人周围设置陷阱。造成电属性HP12分之一的伤害，在雨天伤害翻倍。
+使用者在敌人周围设置陷阱。造成电属性HP十二分之一的伤害，在雨天伤害翻倍。
 The user dances to encourage its ally. Its attacks this turn will be critical hits.
 The user dances to encourage its ally. Its attacks this turn will be critical hits.
 The user coils its body to generate an electric field, levitating for five turns and raising its Attack and Sp. Def by two steps.
@@ -54562,7 +54562,7 @@ OK, {1}! Come back!
 The {1} withdrew!
 {1}，回来吧！
 {1} withdrew {2}!
-{1}，收回了{2}！
+{1}收回了{2}！
 You're in charge, {1}{2}!
 交给你了，{1}{2}！
 Go for it, {1}{2}!
@@ -58836,7 +58836,7 @@ A set of silver eyes rests atop Carnation Tower today. I couldn't shake the feel
 To anyone reading this, I urge you: Speak to my friend at the Monument. As long as He stands without rule, we can act without fear.
 读到这里的人啊，我敦促你们：去和我那在纪念碑的朋友谈谈吧，只要他屹立不倒，我们就能无所畏惧。
 June 11th
-6月1一日
+6月11日
 I can't afford to speak.
 我无法说话。
 I can't afford to trust.
@@ -59202,9 +59202,9 @@ September
 October
 十月
 November
-11月
+十一月
 December
-12月
+十二月
 Jan.
 一月
 Feb.
@@ -59224,9 +59224,9 @@ Sep.
 Oct.
 十月
 Nov.
-11月
+十一月
 Dec.
-12月
+十二月
 Spring
 春
 Summer

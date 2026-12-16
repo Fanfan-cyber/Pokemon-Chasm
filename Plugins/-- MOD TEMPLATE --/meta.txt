@@ -1,3 +1,3 @@
-﻿Name      = YOUR MOD NAME HERE
-Requires  = Tectonic Modding Base
-Credits   = YOUR NAME HERE
+﻿Name      = YOUR_MOD_NAME_HERE
+Requires  = Chasm Modding Base
+Credits   = YOUR_NAME_HERE

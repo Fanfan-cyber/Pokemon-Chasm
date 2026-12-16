@@ -1,0 +1,15 @@
+﻿Name      = Chasm Modding Base
+Requires  = Chasm Battle
+Requires  = Chasm Battle Frontier
+Requires  = Chasm Debug
+Requires  = Chasm DexNav
+Requires  = Chasm Follower Pokemon
+Requires  = Chasm Game Data
+Requires  = Chasm Game Processing
+Requires  = Chasm Graphics and UI
+Requires  = Chasm Main Quest Tracker
+Requires  = Chasm MasterDex
+Requires  = Chasm Multiple Save
+Requires  = Chasm Other
+Requires  = Chasm PokEstate
+Requires  = Chasm Randomizer

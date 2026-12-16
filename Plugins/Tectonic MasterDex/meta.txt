@@ -1,3 +1,0 @@
-Name         = Tectonic MasterDex
-Credits      = Essentials v19 Team,Zinnia,Beta
-Requires	 = Tectonic Graphics
