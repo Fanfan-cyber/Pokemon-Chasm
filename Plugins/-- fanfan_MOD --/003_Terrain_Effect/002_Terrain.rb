@@ -1,12 +1,10 @@
 class PokeBattle_Battle::Terrain
-  attr_reader :battle, :id, :name, :duration, :effects, :terrain_announcement
+  attr_reader :battle, :name, :effects, :terrain_announcement
   attr_reader :multipliers, :strengthened_message, :weakened_message
   attr_reader :modify_nature_power, :modify_secret_power_effect, :tailwind_duration, :inverse_battle
   attr_reader :creatable_terrain, :always_online
 
-  DEFAULT_TERRAIN_DURATION  = 5
   TERRAIN_DURATION_EXPANDED = 3
-  INFINITE_TERRAIN_DURATION = -1
 
   ACTIVATE_VARIETY_TERRAIN_SETTING   = false
   OPPOSING_ADVANTAGEOUS_TYPE_TERRAIN = true
@@ -152,10 +150,6 @@ class PokeBattle_Battle::Terrain
 
   def default_duration? # unsued
     @duration == PokeBattle_Battle::Terrain::DEFAULT_TERRAIN_DURATION
-  end
-
-  def infinite?
-    @duration == PokeBattle_Battle::Terrain::INFINITE_TERRAIN_DURATION
   end
 
   def end?

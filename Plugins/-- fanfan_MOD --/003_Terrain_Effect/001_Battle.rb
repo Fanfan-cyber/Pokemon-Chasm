@@ -1,4 +1,26 @@
+module TerrainUtility
+  def formatted_terrain_id(terrain_id); terrain_id.to_s.downcase.to_sym; end
+  def terrain_class_name(terrain_id); "PokeBattle_Battle::Terrain_#{terrain_id}"; end
+
+  def terrain_id_valid?(terrain_id); Object.const_defined?(terrain_class_name(formatted_terrain_id(terrain_id))); end
+  def duration_valid?(duration); duration > 0 || duration == -1; end
+  def duration_infinite?(duration); duration == PokeBattle_Battle::Terrain::INFINITE_TERRAIN_DURATION; end
+end
+
+class PokeBattle_Battle::Terrain
+  include TerrainUtility
+
+  attr_reader :id, :duration
+
+  DEFAULT_TERRAIN_DURATION = 5
+  INFINITE_TERRAIN_DURATION = -1
+
+  def infinite?; @duration == PokeBattle_Battle::Terrain::INFINITE_TERRAIN_DURATION; end
+end
+
 class PokeBattle_Battle
+  include TerrainUtility
+
   attr_reader :stacked_terrains # array，场地层
   attr_reader :current_terrain  # object，当前场地
 
@@ -13,6 +35,55 @@ class PokeBattle_Battle
     # 开启默认场地的逻辑
     #set_default_terrain
     #apply_terrain_effect(:begin_battle)
+  end
+
+  def has_terrain?; @stacked_terrains.any?; end
+  def create_current_terrain?(terrain_id); terrain_id == @current_terrain&.id; end
+  def terrain_infinite?; @current_terrain&.infinite?; end
+
+  # 开启一个新的场地，duration为-1时为持续时间无限，即为永久场地
+  def create_new_terrain(terrain_id, duration = PokeBattle_Battle::Terrain::DEFAULT_TERRAIN_DURATION, transfer: false)
+    # 检查duration
+    return unless duration_valid?(duration)
+    # 检查terrain_id
+    formatted_terrain_id = formatted_terrain_id(terrain_id)
+    terrain_class_name = terrain_class_name(formatted_terrain_id)
+    return unless Object.const_defined?(terrain_class_name)
+
+    if has_terrain? && create_current_terrain?(formatted_terrain_id) # 已经存在场地，且新场地与当前场地相同时
+      return if terrain_infinite? # 当前持续时间无限时，直接返回
+      # 当前持续时间更大时，直接返回
+      # 当前持续时间更小时，同步为新持续时间
+      if duration_infinite?(duration) # try to create a infinite terrain
+      
+        remove_terrain(remove_all: true) # remove all terrains from terrain layers, except base
+        add_terrain(@current_terrain) # add terrain to terrain layers
+        set_terrain_duration(duration)
+        pbDisplay(_INTL("The terrain will exist forever!")) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION_INFINITE
+        #echoln("[Terrain set] #{terrain_name} was set! [#{stacked_terrains_stat}]")
+      else
+        add_terrain_duration([duration, PokeBattle_Battle::Terrain::TERRAN_DURATION_EXPANDED].min) # expand terrain duration
+        pbDisplay(_INTL("The terrain has already existed!")) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_EXISTED
+        pbDisplay(_INTL("Its duration expanded to {1}!", terrain_duration)) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION_EXPAND
+      end
+      return # return nil because actually it didn't create a new terrain
+    end
+
+    # create new terrain
+    return unless can_create_terrain?(formatted_terrain_id)
+
+    end_current_terrain
+    remove_terrain(-1) if transfer # transfer to another terrain, remove the current one
+
+    new_terrain = Object.const_get(terrain_class_name).new(self, duration) # create the new terrain
+    removed_terrain = remove_same_terrain(new_terrain, duration) # remove the same terrain
+
+    # add the new terrain to terrain layers
+    add_terrain(new_terrain)
+    set_current_terrain(new_terrain)
+    add_terrain_duration(removed_terrain.duration) if removed_terrain # add duration of the removed terrain 
+    start_new_terrain
+    new_terrain # return the new terrain
   end
 
   # 开启场地
@@ -96,55 +167,10 @@ class PokeBattle_Battle
     create_new_terrain(type_terrains.sample, duration)
   end
 
-  def create_new_terrain(terrain_id, duration = PokeBattle_Battle::Terrain::DEFAULT_TERRAIN_DURATION, transfer = false)
-    return if try_create_zero_duration_terrain?(duration)
-    formatted_terrain_id = terrain_id.to_s.downcase.to_sym
-    terrain_class_name = "PokeBattle_Battle::Terrain_#{formatted_terrain_id}"
-    return if try_create_base_terrain?(formatted_terrain_id) && !can_create_base_terrain? # create base only once
-    return unless Object.const_defined?(terrain_class_name)
-
-    # already exists terrains, try to create a new terrain
-    if has_terrain?
-      if try_create_current_terrain?(formatted_terrain_id) # try to create the same terrain
-        return if infinite_terrain? # return if already infinite
-        if try_create_infinite_terrain?(duration) # try to create a infinite terrain
-          remove_terrain(remove_all: true) # remove all terrains from terrain layers, except base
-          add_terrain(@current_terrain) # add terrain to terrain layers
-          set_terrain_duration(duration)
-          pbDisplay(_INTL("The terrain will exist forever!")) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION_INFINITE
-          #echoln("[Terrain set] #{terrain_name} was set! [#{stacked_terrains_stat}]")
-        else
-          add_terrain_duration([duration, PokeBattle_Battle::Terrain::TERRAN_DURATION_EXPANDED].min) # expand terrain duration
-          pbDisplay(_INTL("The terrain has already existed!")) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_EXISTED
-          pbDisplay(_INTL("Its duration expanded to {1}!", terrain_duration)) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION_EXPAND
-        end
-        return # return nil because actually it didn't create a new terrain
-      else # try to create a different terrain
-
-      end
-    end
-
-    # create new terrain
-    return unless can_create_terrain?(formatted_terrain_id)
-
-    end_current_terrain
-    remove_terrain(-1) if transfer # transfer to another terrain, remove the current one
-
-    new_terrain = Object.const_get(terrain_class_name).new(self, duration) # create the new terrain
-    removed_terrain = remove_same_terrain(new_terrain, duration) # remove the same terrain
-
-    # add the new terrain to terrain layers
-    add_terrain(new_terrain)
-    set_current_terrain(new_terrain)
-    add_terrain_duration(removed_terrain.duration) if removed_terrain # add duration of the removed terrain 
-    start_new_terrain
-    new_terrain # return the new terrain
-  end
-
   def remove_same_terrain(terrain, duration = PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION)
     return unless has_terrain?
     removed_terrain = nil
-    if try_create_infinite_terrain?(duration)
+    if duration_infinite?(duration)
       remove_terrain(remove_all: true) # remove all terrains from terrain layers, except base
     else
       removed_terrain = remove_terrain(terrain: terrain, ignore_infinite: false) # remove the same terrain in terrain layers
@@ -238,7 +264,7 @@ class PokeBattle_Battle
   def transfer_current_terrain(terrain_id, duration = PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION) # unused
     return unless has_terrain?
     return unless can_create_terrain?(terrain_id)
-    create_new_terrain(terrain_id, duration, true)
+    create_new_terrain(terrain_id, duration, transfer: true)
   end
 
   def can_create_terrain?(terrain_id) # to-do: expand this method
@@ -288,7 +314,7 @@ class PokeBattle_Battle
     case type
     when :start
       pbDisplay(message) if message && !message.empty?
-      if infinite_terrain?
+      if terrain_infinite?
         pbDisplay(_INTL("The terrain will exist forever!")) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION_INFINITE
       else
         pbDisplay(_INTL("The terrain will last for {1} more turns!", terrain_duration)) if PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION
@@ -296,7 +322,7 @@ class PokeBattle_Battle
     when :continue
       message = @current_terrain.terrain_announcement[:start] if !message || message.empty?
       pbDisplay(message) if message && !message.empty?
-      pbDisplay(_INTL("The terrain will last for {1} more turns!", terrain_duration)) if !infinite_terrain? && PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION
+      pbDisplay(_INTL("The terrain will last for {1} more turns!", terrain_duration)) if !terrain_infinite? && PokeBattle_Battle::Terrain::ANNOUNCE_TERRAN_DURATION
     when :end
       pbDisplay(message) if message && !message.empty?
     end
@@ -312,38 +338,8 @@ class PokeBattle_Battle
     @current_terrain.apply_terrain_effect(key, *args) # top terrain triggers
   end
 
-  def try_create_zero_duration_terrain?(duration)
-    duration == 0
-  end
-
-  def try_create_infinite_terrain?(duration)
-    duration == PokeBattle_Battle::Terrain::INFINITE_TERRAN_DURATION
-  end
-
-  def can_create_base_terrain?
-    @stacked_terrains.empty?
-  end
-
-  def try_create_base_terrain?(terrain_id)
-    terrain_id == :base
-  end
-
-  def try_create_current_terrain?(terrain_id)
-    terrain_id == @current_terrain.id
-  end
-
   def has_base? # unused
     base_terrain&.is_base?
-  end
-
-  def has_terrain?
-    @stacked_terrains.length >= 2
-  end
-  alias has_top_terrain? has_terrain?
-  alias existing_terrain? has_terrain?
-
-  def infinite_terrain?
-    has_terrain? && @current_terrain.infinite?
   end
 
   def top_terrain_unchanged?
