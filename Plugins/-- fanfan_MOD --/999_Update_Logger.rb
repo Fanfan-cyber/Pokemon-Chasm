@@ -245,7 +245,9 @@ storymode/nostorymode，开启/关闭剧情模式
 50.移除了Cable Club相关的支持
 51.移除了RPG Maker XP的工程文件
 52.删除了Visual Studio Code的fanfan_MOD.code-workspace文件
-53.
+53.将Maker Studio的Mods更新到了最新
+54.增加了Maker Studio中Ruby Debugger (VS Code)的Mod
+55.
 
 #==============================================================================#
 以上部分记录了此游戏当前版本的更新记录，供参考。
